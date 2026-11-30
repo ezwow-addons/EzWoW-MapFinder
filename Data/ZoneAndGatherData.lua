@@ -44,7 +44,7 @@ local QUERY_SYNONYMS = {
 
 local ZONE_BOUNDS = {
 	{ uiMapID = 1411, mapID = 1, mtype = 3, isCity = false, xMin = -1716.67, yMin = -7250.0, xMax = 1808.33, yMax = -1962.5, key = "Durotar" },
-	{ uiMapID = 1412, mapID = 1, mtype = 3, isCity = false, xMin = -3697.92, yMin = -3089.58, xMax = -272.92, yMax = 2047.92, key = "Mulgore" },
+	{ uiMapID = 1412, mapID = 1, mtype = 3, isCity = false, xMin = -3835.416, yMin = -3675.0, xMax = 266.666, yMax = 2479.167, key = "Mulgore" },
 	{ uiMapID = 1413, mapID = 1, mtype = 3, isCity = false, xMin = -5143.75, yMin = -7510.42, xMax = 1612.5, yMax = 2622.92, key = "The Barrens" },
 	{ uiMapID = 1414, mapID = 1, mtype = 2, isCity = false, xMin = -11733.3, yMin = -19733.21, xMax = 12799.9, yMax = 17066.6, key = "Kalimdor" },
 	{ uiMapID = 1415, mapID = 0, mtype = 2, isCity = false, xMin = -16000.0, yMin = -19199.9, xMax = 7466.6, yMax = 16000.0, key = "Eastern Kingdoms" },
@@ -55,7 +55,7 @@ local ZONE_BOUNDS = {
 	{ uiMapID = 1420, mapID = 0, mtype = 3, isCity = false, xMin = 825.0, yMin = -1485.42, xMax = 3837.5, yMax = 3033.33, key = "Tirisfal Glades" },
 	{ uiMapID = 1421, mapID = 0, mtype = 3, isCity = false, xMin = -1133.33, yMin = -750.0, xMax = 1666.67, yMax = 3450.0, key = "Silverpine Forest" },
 	{ uiMapID = 1422, mapID = 0, mtype = 3, isCity = false, xMin = 500.0, yMin = -3883.33, xMax = 3366.67, yMax = 416.67, key = "Western Plaguelands" },
-	{ uiMapID = 1423, mapID = 0, mtype = 3, isCity = false, xMin = 1218.75, yMin = -6056.25, xMax = 3800.0, yMax = -2185.42, key = "Eastern Plaguelands" },
+	{ uiMapID = 1423, mapID = 0, mtype = 3, isCity = false, xMin = 825.0, yMin = -6558.334, xMax = 3691.667, yMax = -2256.25, key = "Eastern Plaguelands" },
 	{ uiMapID = 1424, mapID = 0, mtype = 3, isCity = false, xMin = -1733.33, yMin = -2133.33, xMax = 400.0, yMax = 1066.67, key = "Hillsbrad Foothills" },
 	{ uiMapID = 1425, mapID = 0, mtype = 3, isCity = false, xMin = -1100.0, yMin = -5425.0, xMax = 1466.67, yMax = -1575.0, key = "The Hinterlands" },
 	{ uiMapID = 1426, mapID = 0, mtype = 3, isCity = false, xMin = -7160.42, yMin = -3122.92, xMax = -3877.08, yMax = 1802.08, key = "Dun Morogh" },
@@ -65,7 +65,7 @@ local ZONE_BOUNDS = {
 	{ uiMapID = 1430, mapID = 0, mtype = 3, isCity = false, xMin = -11533.33, yMin = -3333.33, xMax = -9866.67, yMax = -833.33, key = "Deadwind Pass" },
 	{ uiMapID = 1431, mapID = 0, mtype = 3, isCity = false, xMin = -11516.67, yMin = -1866.67, xMax = -9716.67, yMax = 833.33, key = "Duskwood" },
 	{ uiMapID = 1432, mapID = 0, mtype = 3, isCity = false, xMin = -6327.08, yMin = -4752.08, xMax = -4487.5, yMax = -1993.75, key = "Loch Modan" },
-	{ uiMapID = 1433, mapID = 0, mtype = 3, isCity = false, xMin = -10022.92, yMin = -3741.67, xMax = -8575.0, yMax = -1570.83, key = "Redridge Mountains" },
+	{ uiMapID = 1433, mapID = 0, mtype = 3, isCity = false, xMin = -10022.916, yMin = -3852.084, xMax = -8575.0, yMax = -1681.25, key = "Redridge Mountains" },
 	{ uiMapID = 1434, mapID = 0, mtype = 3, isCity = false, xMin = -15422.92, yMin = -4160.42, xMax = -11168.75, yMax = 2220.83, key = "Stranglethorn Vale" },
 	{ uiMapID = 1435, mapID = 0, mtype = 3, isCity = false, xMin = -11150.0, yMin = -4516.67, xMax = -9620.83, yMax = -2222.92, key = "Swamp of Sorrows" },
 	{ uiMapID = 1436, mapID = 0, mtype = 3, isCity = false, xMin = -11733.33, yMin = -483.33, xMax = -9400.0, yMax = 3016.67, key = "Westfall" },
@@ -85,7 +85,7 @@ local ZONE_BOUNDS = {
 	{ uiMapID = 1450, mapID = 1, mtype = 3, isCity = false, xMin = 6952.08, yMin = -3689.58, xMax = 8491.67, yMax = -1381.25, key = "Moonglade" },
 	{ uiMapID = 1451, mapID = 1, mtype = 3, isCity = false, xMin = -8281.25, yMin = -945.83, xMax = -5958.33, yMax = 2537.5, key = "Silithus" },
 	{ uiMapID = 1452, mapID = 1, mtype = 3, isCity = false, xMin = 3800.0, yMin = -7416.67, xMax = 8533.33, yMax = -316.67, key = "Winterspring" },
-	{ uiMapID = 1453, mapID = 0, mtype = 3, isCity = true, xMin = -9175.2, yMin = 36.7, xMax = -8278.85, yMax = 1380.97, key = "Stormwind City" },
+	{ uiMapID = 1453, mapID = 0, mtype = 3, isCity = true, xMin = -9154.17, yMin = -14.584, xMax = -7995.83, yMax = 1722.92, key = "Stormwind City" },
 	{ uiMapID = 1454, mapID = 1, mtype = 3, isCity = true, xMin = 1338.46, yMin = -5083.21, xMax = 2273.88, yMax = -3680.6, key = "Orgrimmar" },
 	{ uiMapID = 1455, mapID = 0, mtype = 3, isCity = true, xMin = -5096.85, yMin = -1504.22, xMax = -4569.24, yMax = -713.59, key = "Ironforge" },
 	{ uiMapID = 1456, mapID = 1, mtype = 3, isCity = true, xMin = -1545.83, yMin = -527.08, xMax = -850.0, yMax = 516.67, key = "Thunder Bluff" },
@@ -94,7 +94,21 @@ local ZONE_BOUNDS = {
 	{ uiMapID = 1459, mapID = 30, mtype = 3, isCity = false, xMin = -1739.58, yMin = -2456.25, xMax = 1085.42, yMax = 1781.25, key = "Alterac Valley" },
 	{ uiMapID = 1460, mapID = 489, mtype = 3, isCity = false, xMin = 862.5, yMin = 895.83, xMax = 1627.08, yMax = 2041.67, key = "Warsong Gulch" },
 	{ uiMapID = 1461, mapID = 529, mtype = 3, isCity = false, xMin = 337.5, yMin = 102.08, xMax = 1508.33, yMax = 1858.33, key = "Arathi Basin" },
-	{ uiMapID = 947, mapID = 0, mtype = 1, isCity = false, xMin = -16000.0, yMin = -7466.7, xMax = 6933.3, yMax = 8000.0, key = "Azeroth" },
+	{ uiMapID = 1463, mapID = 0, mtype = 2, isCity = false, xMin = -15980.0, yMin = -11880.0, xMax = 5817.0, yMax = 9917.0, key = "Eastern Kingdoms" },
+	{ uiMapID = 1464, mapID = 1, mtype = 2, isCity = false, xMin = -11870.0, yMin = -13370.0, xMax = 12470.0, yMax = 10970.0, key = "Kalimdor" },
+	{ uiMapID = 2482, mapID = 1, mtype = 3, isCity = false, xMin = 3989.583, yMin = -4395.834, xMax = 6304.166, yMax = -922.916, key = "Mount Hyjal" },
+	{ uiMapID = 2521, mapID = 2991, mtype = 3, isCity = false, xMin = 1247.917, yMin = -1331.25, xMax = 4956.25, yMax = 4231.25, key = "Zephras Isle" },
+	{ uiMapID = 2524, mapID = 2997, mtype = 6, isCity = false, xMin = -835.416, yMin = 993.75, xMax = 447.916, yMax = 2918.75, key = "Darkspear Islands" },
+	{ uiMapID = 2548, mapID = 0, mtype = 3, isCity = false, xMin = -9700.0, yMin = -6741.666, xMax = -6466.666, yMax = -1891.666, key = "Riverglades" },
+	{ uiMapID = 2652, mapID = 1, mtype = 3, isCity = false, xMin = -3266.666, yMin = -25.0, xMax = -1900.0, yMax = 2025.0, key = "Shen'dralas" },
+	{ uiMapID = 2665, mapID = 2991, mtype = 3, isCity = false, xMin = 1247.92, yMin = -1331.25, xMax = 4956.25, yMax = 4231.25, key = "Zephras Isle" },
+	{ uiMapID = 947, mtype = 1, isCity = false, key = "Azeroth" },
+}
+
+-- Azeroth places each continent in a separate rectangle within the map art.
+local WORLD_MAP_REGIONS = {
+	[0] = { mapID = 0, xMin = -16000.0, yMin = -7466.700, xMax = 6933.300, yMax = 8000.0, uMin = 0.5505, vMin = 0.0994, uMax = 0.8966, vMax = 0.8691 },
+	[1] = { mapID = 1, xMin = -12800.0, yMin = -9600.0, xMax = 12266.700, yMax = 6933.300, uMin = 0.0399, vMin = 0.0855, uMax = 0.4083, vMax = 0.9234 },
 }
 
 local ZONE_BOUNDS_BY_ID = {}
@@ -108,23 +122,23 @@ end
 
 local INSTANCE_ZONES = {
 	[33] = { uiMapID = 1421, mx = 0.448, my = 0.678, key = "Shadowfang Keep" },
-	[34] = { uiMapID = 1453, mx = 0.506, my = 0.666, key = "The Stockade" },
-	[36] = { uiMapID = 1436, mx = 0.426, my = 0.718, key = "The Deadmines" },
-	[43] = { uiMapID = 1413, mx = 0.460, my = 0.364, key = "Wailing Caverns" },
+	[34] = { uiMapID = 1453, mx = 0.516, my = 0.694, key = "The Stockade" },
+	[36] = { uiMapID = 1436, mx = 0.425, my = 0.717, key = "The Deadmines" },
+	[43] = { uiMapID = 1413, mx = 0.4599, my = 0.3627, key = "Wailing Caverns" },
 	[47] = { uiMapID = 1413, mx = 0.415, my = 0.896, key = "Razorfen Kraul" },
 	[48] = { uiMapID = 1440, mx = 0.145, my = 0.142, key = "Blackfathom Deeps" },
-	[70] = { uiMapID = 1418, mx = 0.416, my = 0.116, key = "Uldaman" },
+	[70] = { uiMapID = 1418, mx = 0.4423, my = 0.1221, key = "Uldaman" },
 	[90] = { uiMapID = 1426, mx = 0.241, my = 0.398, key = "Gnomeregan" },
 	[109] = { uiMapID = 1435, mx = 0.700, my = 0.536, key = "The Temple of Atal'Hakkar" },
 	[129] = { uiMapID = 1413, mx = 0.490, my = 0.932, key = "Razorfen Downs" },
-	[189] = { uiMapID = 1420, mx = 0.852, my = 0.322, key = "Scarlet Monastery" },
+	[189] = { uiMapID = 1420, mx = 0.826, my = 0.338, key = "Scarlet Monastery" },
 	[209] = { uiMapID = 1446, mx = 0.390, my = 0.200, key = "Zul'Farrak" },
 	[229] = { uiMapID = 1428, mx = 0.294, my = 0.382, key = "Blackrock Spire" },
 	[230] = { uiMapID = 1427, mx = 0.348, my = 0.850, key = "Blackrock Depths" },
 	[249] = { uiMapID = 1445, mx = 0.526, my = 0.762, key = "Onyxia's Lair" },
 	[289] = { uiMapID = 1422, mx = 0.694, my = 0.732, key = "Scholomance" },
 	[309] = { uiMapID = 1434, mx = 0.538, my = 0.176, key = "Zul'Gurub" },
-	[329] = { uiMapID = 1423, mx = 0.276, my = 0.116, key = "Stratholme" },
+	[329] = { uiMapID = 1423, mx = 0.309, my = 0.166, key = "Stratholme" },
 	[349] = { uiMapID = 1443, mx = 0.292, my = 0.626, key = "Maraudon" },
 	[369] = { uiMapID = 1453, mx = 0.696, my = 0.308, key = "Deeprun Tram" },
 	[389] = { uiMapID = 1454, mx = 0.526, my = 0.490, key = "Ragefire Chasm" },
@@ -146,7 +160,10 @@ end
 local EXTRA_ZONE_KEY_BY_MAPID = {
 	[2482] = "Mount Hyjal",
 	[2521] = "Zephras Isle",
+	[2524] = "Darkspear Islands",
 	[2548] = "Riverglades",
+	[2652] = "Shen'dralas",
+	[2665] = "Zephras Isle",
 }
 for mapID, zKey in pairs(EXTRA_ZONE_KEY_BY_MAPID) do
 	if not ZONE_ID_BY_KEY[zKey] then
@@ -155,6 +172,8 @@ for mapID, zKey in pairs(EXTRA_ZONE_KEY_BY_MAPID) do
 end
 
 local ZONE_NAMES = {
+	["Darkspear Islands"] = { enUS = "Darkspear Islands", koKR = "검은창 군도" },
+	["Shen'dralas"] = { enUS = "Shen'dralas", koKR = "셴드랄라스" },
 	["Ahn'Qiraj"] = { enUS = "Ahn'Qiraj", koKR = "안퀴라즈", deDE = "Ahn'Qiraj", frFR = "Ahn'Qiraj", esES = "Ahn'Qiraj", ruRU = "Ан'Кираж", zhCN = "安其拉", zhTW = "安其拉" },
 	["Alterac Mountains"] = { enUS = "Alterac Mountains", koKR = "알터랙 산맥", deDE = "Alteracgebirge", frFR = "Montagnes d'Alterac", esES = "Montañas de Alterac", ruRU = "Альтеракские горы", zhCN = "奥特兰克山脉", zhTW = "奧特蘭克山脈" },
 	["Alterac Valley"] = { enUS = "Alterac Valley", koKR = "알터랙 계곡", deDE = "Alteractal", frFR = "Vallée d'Alterac", esES = "Valle de Alterac", ruRU = "Альтеракская долина", zhCN = "奥特兰克山谷", zhTW = "奧特蘭克山谷" },
@@ -578,6 +597,7 @@ local FACTION_COLORS = {
 ns.ROLES = ROLES
 ns.QUERY_SYNONYMS = QUERY_SYNONYMS
 ns.ZONE_BOUNDS = ZONE_BOUNDS
+ns.WORLD_MAP_REGIONS = WORLD_MAP_REGIONS
 ns.ZONE_BOUNDS_BY_ID = ZONE_BOUNDS_BY_ID
 ns.ZONE_ID_BY_KEY = ZONE_ID_BY_KEY
 ns.INSTANCE_ZONES = INSTANCE_ZONES

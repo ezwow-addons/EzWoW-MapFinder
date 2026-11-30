@@ -1,7 +1,9 @@
-# v2.0.57
+# v2.0.58
 
 ### 한국어
-- 게임에서 새로 확인한 데이터(퀘스트 정보·공유 기록 기본값)를 반영했습니다.
+- 월드맵의 던전 입구와 NPC·오브젝트 검색 위치를 보정했습니다.
+- 한국어 검색 이름과 지도 지원 지역을 갱신했습니다.
 
 ### English
-- Added newly confirmed data from the game (quest info, shared-record defaults).
+- Aligned dungeon entrances and NPC and object search pins on world maps.
+- Updated Korean search names and supported map regions.

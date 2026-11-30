@@ -476,7 +476,7 @@ end
 
 -- map position (0-1) on a zone with known bounds -> continent id, world x, world y
 local function boundsToWorld(b, mx, my)
-    if not (b and isUsableNumber(mx) and isUsableNumber(my)) then return nil end
+    if not (b and b.xMax and isUsableNumber(mx) and isUsableNumber(my)) then return nil end
     return b.mapID, b.xMax - my * (b.xMax - b.xMin), b.yMax - mx * (b.yMax - b.yMin)
 end
 

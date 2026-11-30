@@ -20,6 +20,7 @@ local ROLES = ns.ROLES
 local QUERY_SYNONYMS = ns.QUERY_SYNONYMS
 local ZONE_BOUNDS = ns.ZONE_BOUNDS
 local ZONE_BOUNDS_BY_ID = ns.ZONE_BOUNDS_BY_ID
+local WORLD_MAP_REGIONS = ns.WORLD_MAP_REGIONS
 local ZONE_ID_BY_KEY = ns.ZONE_ID_BY_KEY
 local INSTANCE_ZONES = ns.INSTANCE_ZONES
 local EXTRA_ZONE_KEY_BY_MAPID = ns.EXTRA_ZONE_KEY_BY_MAPID
@@ -131,7 +132,8 @@ local function insideKnownZone(instID, wx, wy)
     if cached ~= nil then return cached end
     local found = false
     for _, zb in ipairs(ZONE_BOUNDS or {}) do
-        if zb.mapID == instID and zb.mtype == 3 and wx >= zb.xMin and wx <= zb.xMax and wy >= zb.yMin and wy <= zb.yMax then
+        if zb.mapID == instID and (zb.mtype == 3 or zb.mtype == 6)
+            and wx >= zb.xMin and wx <= zb.xMax and wy >= zb.yMin and wy <= zb.yMax then
             found = true
             break
         end
@@ -145,13 +147,58 @@ local wideMapCache = {}
 local function isWideMap(mapID)
     local cached = wideMapCache[mapID]
     if cached ~= nil then return cached end
-    local wide = false
+    local bounds = ZONE_BOUNDS_BY_ID[mapID]
+    local wide = bounds and bounds.mtype <= 2 or false
     if C_Map and C_Map.GetMapInfo then
         local ok, info = pcall(C_Map.GetMapInfo, mapID)
         if ok and type(info) == "table" and type(info.mapType) == "number" then wide = info.mapType <= 2 end
     end
     wideMapCache[mapID] = wide
     return wide
+end
+
+local function projectOnClientMap(instanceID, x, y, mapID)
+    if not (C_Map and C_Map.GetMapPosFromWorldPos and CreateVector2D and x and y) then return end
+    local ok, resolved, pos = pcall(C_Map.GetMapPosFromWorldPos, instanceID, CreateVector2D(x, y), mapID)
+    if not ok or (issecretvalue and (issecretvalue(resolved) or issecretvalue(pos))) or resolved ~= mapID or not pos then return end
+    local readable, mx, my = pcall(pos.GetXY, pos)
+    if readable and not (issecretvalue and (issecretvalue(mx) or issecretvalue(my)))
+        and type(mx) == "number" and type(my) == "number" and mx >= 0 and mx <= 1 and my >= 0 and my <= 1 then
+        return mx, my
+    end
+end
+
+local function projectOnMapBounds(instanceID, x, y, mapID)
+    local bounds = mapID == 947 and WORLD_MAP_REGIONS[instanceID] or ZONE_BOUNDS_BY_ID[mapID]
+    if not (bounds and bounds.mapID == instanceID and type(x) == "number" and type(y) == "number"
+        and x >= bounds.xMin and x <= bounds.xMax and y >= bounds.yMin and y <= bounds.yMax) then return end
+    local mx = (bounds.yMax - y) / (bounds.yMax - bounds.yMin)
+    local my = (bounds.xMax - x) / (bounds.xMax - bounds.xMin)
+    if bounds.uMin then
+        mx = bounds.uMin + mx * (bounds.uMax - bounds.uMin)
+        my = bounds.vMin + my * (bounds.vMax - bounds.vMin)
+    end
+    return mx, my
+end
+
+local function reprojectMapPoint(fromMap, mx, my, targetMapID)
+    if type(mx) ~= "number" or type(my) ~= "number" then return end
+    if C_Map and C_Map.GetWorldPosFromMapPos and CreateVector2D then
+        local ok, continent, world = pcall(C_Map.GetWorldPosFromMapPos, fromMap, CreateVector2D(mx, my))
+        if ok and not (issecretvalue and (issecretvalue(continent) or issecretvalue(world))) and continent and world then
+            local valid, x, y = pcall(world.GetXY, world)
+            if valid and not (issecretvalue and (issecretvalue(x) or issecretvalue(y))) then
+                local targetX, targetY = projectOnClientMap(continent, x, y, targetMapID)
+                if targetX then return targetX, targetY end
+            end
+        end
+    end
+    local bounds = ZONE_BOUNDS_BY_ID[fromMap]
+    if bounds and bounds.xMax then
+        local x = bounds.xMax - my * (bounds.xMax - bounds.xMin)
+        local y = bounds.yMax - mx * (bounds.yMax - bounds.yMin)
+        return projectOnMapBounds(bounds.mapID, x, y, targetMapID)
+    end
 end
 
 function EntitySearchEngine.projectWorldSpawnToMap(spawn, targetMapID)
@@ -172,19 +219,8 @@ function EntitySearchEngine.projectWorldSpawnToMap(spawn, targetMapID)
         if not targetMapID or targetMapID == sMapID then
             return sMapID, smx, smy, zKey
         end
-        local tbVal = ZONE_BOUNDS_BY_ID[targetMapID]
-        -- the world map (mtype 1) draws both continents with their own offset: no straight-line bounds
-        if zbVal and tbVal and tbVal.mtype ~= 1 and zbVal.mapID == tbVal.mapID and smx and smy then
-            local worldY = zbVal.yMax - smx * (zbVal.yMax - zbVal.yMin)
-            local worldX = zbVal.xMax - smy * (zbVal.xMax - zbVal.xMin)
-            if worldX >= tbVal.xMin and worldX <= tbVal.xMax and worldY >= tbVal.yMin and worldY <= tbVal.yMax then
-                local mxVal = (tbVal.yMax - worldY) / (tbVal.yMax - tbVal.yMin)
-                local myVal = (tbVal.xMax - worldX) / (tbVal.xMax - tbVal.xMin)
-                if mxVal >= 0 and mxVal <= 1 and myVal >= 0 and myVal <= 1 then
-                    return targetMapID, mxVal, myVal, zKey
-                end
-            end
-        end
+        local mx, my = reprojectMapPoint(sMapID, smx, smy, targetMapID)
+        if mx then return targetMapID, mx, my, zKey end
         return nil, nil, nil, nil
     end
     local instInfo = INSTANCE_ZONES[instID]
@@ -194,39 +230,14 @@ function EntitySearchEngine.projectWorldSpawnToMap(spawn, targetMapID)
             if targetMapID == instInfo.uiMapID then
                 return targetMapID, instInfo.mx, instInfo.my, instInfo.key
             end
-            local zBound = ZONE_BOUNDS_BY_ID[instInfo.uiMapID]
-            local tBound = ZONE_BOUNDS_BY_ID[targetMapID]
-            if zBound and tBound and tBound.mtype ~= 1 and zBound.mapID == tBound.mapID then
-                local worldY = zBound.yMax - instInfo.mx * (zBound.yMax - zBound.yMin)
-                local worldX = zBound.xMax - instInfo.my * (zBound.xMax - zBound.xMin)
-                if worldX >= tBound.xMin and worldX <= tBound.xMax and worldY >= tBound.yMin and worldY <= tBound.yMax then
-                    local mxVal = (tBound.yMax - worldY) / (tBound.yMax - tBound.yMin)
-                    local myVal = (tBound.xMax - worldX) / (tBound.xMax - tBound.xMin)
-                    return targetMapID, mxVal, myVal, instInfo.key
-                end
-            end
+            local mx, my = reprojectMapPoint(instInfo.uiMapID, instInfo.mx, instInfo.my, targetMapID)
+            if mx then return targetMapID, mx, my, instInfo.key end
+            return nil
         end
         local buttonWidget = ZONE_BOUNDS_BY_ID[targetMapID]
-        -- on the world map only the game's own conversion is right (below)
-        if buttonWidget and buttonWidget.mtype ~= 1 and buttonWidget.mapID == instID and wxVal and wyVal then
-            if wxVal >= buttonWidget.xMin and wxVal <= buttonWidget.xMax and wyVal >= buttonWidget.yMin and wyVal <= buttonWidget.yMax then
-                local mxVal = (buttonWidget.yMax - wyVal) / (buttonWidget.yMax - buttonWidget.yMin)
-                local myVal = (buttonWidget.xMax - wxVal) / (buttonWidget.xMax - buttonWidget.xMin)
-                if mxVal >= 0 and mxVal <= 1 and myVal >= 0 and myVal <= 1 then
-                    return targetMapID, mxVal, myVal, buttonWidget.key
-                end
-            end
-        end
-        if C_Map and C_Map.GetMapPosFromWorldPos and CreateVector2D and wxVal and wyVal then
-            local isCallOk, uiMapID, coordPos = pcall(C_Map.GetMapPosFromWorldPos, instID, CreateVector2D(wxVal, wyVal), targetMapID)
-            if isCallOk and uiMapID and coordPos and coordPos.GetXY then
-                local mxVal, myVal = coordPos:GetXY()
-                if mxVal and myVal and mxVal >= 0 and mxVal <= 1 and myVal >= 0 and myVal <= 1 then
-                    local zbVal = ZONE_BOUNDS_BY_ID[uiMapID]
-                    return uiMapID, mxVal, myVal, zbVal and zbVal.key
-                end
-            end
-        end
+        local mx, my = projectOnClientMap(instID, wxVal, wyVal, targetMapID)
+        if not mx then mx, my = projectOnMapBounds(instID, wxVal, wyVal, targetMapID) end
+        if mx then return targetMapID, mx, my, buttonWidget and buttonWidget.key end
         return nil, nil, nil, nil
     end
 
@@ -237,7 +248,7 @@ function EntitySearchEngine.projectWorldSpawnToMap(spawn, targetMapID)
         local bestZone, bestMx, bestMy
         local bestScore = 999999
         for _, buttonWidget in ipairs(ZONE_BOUNDS) do
-            if buttonWidget.mapID == instID and buttonWidget.mtype == 3 then
+            if buttonWidget.mapID == instID and (buttonWidget.mtype == 3 or buttonWidget.mtype == 6) then
                 if wxVal >= buttonWidget.xMin and wxVal <= buttonWidget.xMax and wyVal >= buttonWidget.yMin and wyVal <= buttonWidget.yMax then
                     local mxVal = (buttonWidget.yMax - wyVal) / (buttonWidget.yMax - buttonWidget.yMin)
                     local myVal = (buttonWidget.xMax - wxVal) / (buttonWidget.xMax - buttonWidget.xMin)
