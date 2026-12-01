@@ -16,7 +16,9 @@
 -- a crossing made swimming). A spot is used once three players crossed it,
 -- in any format, this character's own crossing counting as one of them: one
 -- player walking along a zone border (a cliff foot, a mesa rim) or swimming
--- along a coast notes crossings that lead nowhere. The few
+-- along a coast notes crossings that lead nowhere. Of one border's crossings
+-- only the travelled ones show (roads below): a river or a coast can be
+-- crossed anywhere. The few
 -- found over the sea before swims were told apart are listed in the shipped
 -- data ("exitsBlocked") and never shown.
 -- They are also shipped with the addon (Database/ShareSeed.lua, "exits").
@@ -47,7 +49,7 @@ local MAX_STEP = 40       -- yards: a longer jump between the two samples is not
 local SAME = 60           -- yards: crossings this close are one exit
 local MAX_OWN = 6         -- own exit spots kept per zone pair
 local MAX_PEERS = 8       -- spots from others kept per zone pair
-local MAX_VOTERS = 8
+local MAX_VOTERS = 30      -- (enough to tell a road from a place some players happened to cross)
 -- record format: 2 tells land and water crossings apart (never a ghost's run);
 -- 3 also leaves out crossings made dropping from a height or gliding
 local FORMAT = 3
@@ -174,39 +176,88 @@ local function blocked(from, to, c, x, y)
     return false
 end
 
+-- Of the crossings of one border (both directions) the ones most players took: where it can be crossed anywhere,
+-- three players happen to cross at many places (2026-12-01, user: a row of doors along the river between the Barrens
+-- and Durotar; eight players took the bridge, three to five each of the other places). Kept: 60 % of the most
+-- travelled one's players; one that was swum only when no dry one is kept or none has more players.
+-- spots: { from, to, c, x, y, dir, n, water }; -> the kept ones, in order
+local function roads(spots)
+    local places, placeOf, top = {}, {}, 0
+    for i, sp in ipairs(spots) do
+        local place
+        for _, k in ipairs(places) do
+            if near(k.c, k.x, k.y, sp.c, sp.x, sp.y, SAME) then place = k break end
+        end
+        if not place then
+            place = { c = sp.c, x = sp.x, y = sp.y, n = 0 }
+            places[#places + 1] = place
+        end
+        place.n = math.max(place.n, sp.n)
+        place.water = place.water or sp.water
+        placeOf[i] = place
+        top = math.max(top, place.n)
+    end
+    local dry = false
+    for _, k in ipairs(places) do
+        k.travelled = k.n * 5 >= top * 3
+        if k.travelled and not k.water then dry = true end
+    end
+    local kept = {}
+    for i, sp in ipairs(spots) do
+        local k = placeOf[i]
+        if k.travelled and not (k.water and dry and k.n < top) then kept[#kept + 1] = sp end
+    end
+    return kept
+end
+
 local function changed()
     forMapCache = {}
     if ns.RefreshTransitPins and WorldMapFrame and WorldMapFrame:IsShown() then pcall(ns.RefreshTransitPins) end
 end
 
--- every known spot of every zone pair: calls fn(from, to, continent, x, y, dir)
+-- every spot of every border that shows: calls fn(from, to, continent, x, y, dir)
 local function eachSpot(fn)
-    for key, row in pairs(store() or {}) do
+    local borders, order = {}, {}
+    local function add(from, to, sp, n, water)
+        local c, x, y = sp[1], sp[2], sp[3]
+        if type(c) ~= "number" or type(x) ~= "number" or type(y) ~= "number" or blocked(from, to, c, x, y) then return end
+        local key = math.min(from, to) .. ">" .. math.max(from, to)
+        local list = borders[key]
+        if not list then
+            list = {}
+            borders[key] = list
+            order[#order + 1] = key
+        end
+        list[#list + 1] = { from = from, to = to, c = c, x = x, y = y, dir = sp[4], n = n, water = water or nil }
+    end
+    local function pairOf(key)
         local from, to
         if type(key) == "string" then from, to = key:match("^(%d+)>(%d+)$") end
-        from, to = tonumber(from), tonumber(to)
+        return tonumber(from), tonumber(to)
+    end
+    for key, row in pairs(store() or {}) do
+        local from, to = pairOf(key)
         if from and to and type(row) == "table" then
             for _, sp in ipairs(type(row.own) == "table" and row.own or {}) do
-                if type(sp) == "table" and ownShown(row, sp) then fn(from, to, sp[1], sp[2], sp[3], sp[4]) end
+                if type(sp) == "table" and ownShown(row, sp) then add(from, to, sp, NEEDED, sp[7] == true) end
             end
             for _, sp in ipairs(type(row.peers) == "table" and row.peers or {}) do
-                if type(sp) == "table" and shown(sp) then
-                    fn(from, to, sp[1], sp[2], sp[3], sp[4])
-                end
+                if type(sp) == "table" and shown(sp) then add(from, to, sp, tonumber(sp.n) or NEEDED, sp.water) end
             end
         end
     end
     local s = share()
     local seed = s and type(s.Seed) == "function" and s.Seed("exits")
     for key, spots in pairs(type(seed) == "table" and seed or {}) do
-        local from, to
-        if type(key) == "string" then from, to = key:match("^(%d+)>(%d+)$") end
-        from, to = tonumber(from), tonumber(to)
+        local from, to = pairOf(key)
         if from and to and type(spots) == "table" then
             for _, sp in ipairs(spots) do
-                if type(sp) == "table" then fn(from, to, sp[1], sp[2], sp[3], sp[4]) end
+                if type(sp) == "table" then add(from, to, sp, tonumber(sp[5]) or NEEDED) end
             end
         end
+    end
+    for _, key in ipairs(order) do
+        for _, sp in ipairs(roads(borders[key])) do fn(sp.from, sp.to, sp.c, sp.x, sp.y, sp.dir) end
     end
 end
 
