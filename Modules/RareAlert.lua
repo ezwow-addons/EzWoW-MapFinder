@@ -376,9 +376,11 @@ local function setSecureAlpha(alpha)
     for _, m in ipairs(markBtns) do m:SetAlpha(alpha) end
 end
 
--- Buttons that no longer belong to the card (a new alert or a closed card in
--- combat) can't be changed or hidden until combat ends, and an invisible
--- button still takes clicks: plain frames over them catch the clicks.
+-- Buttons that no longer belong to the card (a new alert in combat) can't be
+-- changed or hidden until combat ends: drawn plates over them take their clicks,
+-- and the card stays up behind them until then. (2026-12-03: the buttons were
+-- made invisible and see-through plates took the clicks; the mouse follows what
+-- is drawn, so whatever takes a click is now visible.)
 -- placedRects: where the buttons were last put ({ left, bottom, width, height }).
 local placedRects, clickBlockers = {}, {}
 local function blockSecureClicks(on)
@@ -388,6 +390,9 @@ local function blockSecureClicks(on)
             f = CreateFrame("Frame", nil, UIParent)
             f:SetFrameStrata("HIGH")
             f:EnableMouse(true)
+            local shade = f:CreateTexture(nil, "ARTWORK")
+            shade:SetAllPoints()
+            shade:SetColorTexture(0.04, 0.05, 0.07, 0.85)
             clickBlockers[i] = f
         end
         f:SetFrameLevel(rect.level + 5)
@@ -411,20 +416,18 @@ local function hideSecureButtons()
 end
 
 function RareAlertNotifier.secureButtonsShown()
-    return targetBtn ~= nil and targetBtn:IsShown() and targetBtn:GetAlpha() > 0
+    return targetBtn ~= nil and targetBtn:IsShown()
 end
 
 -- Shows the buttons for the monster on the card, or hides them with the card.
 function RareAlertNotifier.updateTargetButton()
     if InCombatLockdown() then
         secureUpdatePending = true
-        -- a card closed in combat, or showing another monster: its buttons can't
-        -- be changed until combat ends, so they are made invisible and their
-        -- clicks caught for now
+        -- a card showing another monster (or closed some other way): its buttons
+        -- can't be changed until combat ends, so drawn plates cover them for now
         if targetBtn and targetBtn:IsShown() then
             local shown = alertCard and alertCard:IsShown() and alertCard.targetName
             local stale = not shown or shown ~= targetBtn.forName
-            setSecureAlpha(stale and 0 or 1)
             blockSecureClicks(stale)
         end
         return

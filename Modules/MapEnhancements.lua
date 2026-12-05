@@ -552,11 +552,42 @@ end
 -- Darkness of the screen behind the full-screen map (the map's own blackout texture).
 -- mapBackdropAlpha nil = the game's own look is left alone; a number 0-1 is applied.
 -- Only that texture's alpha changes (not a protected call); the frame still keeps
--- clicks off the world. This is separate from mapFade, which fades the whole map
--- window while moving, so the two settings do not overlap.
+-- clicks off the world while it is drawn. At 0 nothing is drawn there, so its mouse
+-- goes off too and clicks reach the world (2026-12-03: the mouse follows what is
+-- drawn). This is separate from mapFade, which fades the whole map window while
+-- moving, so the two settings do not overlap.
 local backdropOriginalAlpha
 local backdropTouched = false
 local backdropHooked = false
+local backdropMouse   -- { click, motion, wheel } of the frame before its mouse went off
+
+-- clear: the blackout is not drawn, so the frame under it takes no mouse
+function WorldMapCanvasEnhancer.commitBackdropMouse(holder, clear)
+    if not (holder and holder.EnableMouse and holder.IsMouseEnabled) then return end
+    if holder.IsProtected and holder:IsProtected() and InCombatLockdown and InCombatLockdown() then return end
+    if clear then
+        if not backdropMouse then
+            local click = holder.IsMouseClickEnabled and holder:IsMouseClickEnabled()
+            local motion = holder.IsMouseMotionEnabled and holder:IsMouseMotionEnabled()
+            if click == nil then click = holder:IsMouseEnabled() end
+            if motion == nil then motion = holder:IsMouseEnabled() end
+            backdropMouse = { click and true or false, motion and true or false,
+                holder.IsMouseWheelEnabled and holder:IsMouseWheelEnabled() and true or false }
+        end
+        holder:EnableMouse(false)
+        if holder.EnableMouseWheel then holder:EnableMouseWheel(false) end
+    elseif backdropMouse then
+        local saved = backdropMouse
+        backdropMouse = nil
+        if holder.SetMouseClickEnabled and holder.SetMouseMotionEnabled then
+            holder:SetMouseClickEnabled(saved[1])
+            holder:SetMouseMotionEnabled(saved[2])
+        else
+            holder:EnableMouse(saved[1] or saved[2])
+        end
+        if holder.EnableMouseWheel then holder:EnableMouseWheel(saved[3]) end
+    end
+end
 
 function WorldMapCanvasEnhancer.getMapBackdropTexture()
     local mapFrame = _G.WorldMapFrame
@@ -579,9 +610,11 @@ function WorldMapCanvasEnhancer.commitMapBackdrop()
             backdropTouched = true
         end
         tex:SetAlpha(value)
+        WorldMapCanvasEnhancer.commitBackdropMouse(tex:GetParent(), value <= 0)
     elseif backdropTouched then
         tex:SetAlpha(backdropOriginalAlpha or 1)
         backdropTouched = false
+        WorldMapCanvasEnhancer.commitBackdropMouse(tex:GetParent(), false)
     end
 end
 
