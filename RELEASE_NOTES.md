@@ -1,13 +1,9 @@
-# v2.0.63
+# v2.0.64
 
 ### 한국어
-
-- 신규 퀘스트 데이터와 한국어 이름을 보강했습니다.
-- 공유 기록을 EzWoW 채널에서 주고받고, 대량 기록을 여러 프레임에 나눠 처리합니다.
-- 게임에서 새로 확인한 데이터(이름 정보·퀘스트 정보·공유 기록 기본값)를 반영했습니다.
+- 지도 검색과 위치 표시에서 중복으로 보관하는 데이터를 줄이고 퀘스트 핀 갱신을 개선했습니다.
+- 위치와 다국어 이름 정보를 갱신했습니다.
 
 ### English
-
-- Updated quest data and Korean names.
-- Shared records now use the EzWoW channel, and large record batches are processed over multiple frames.
-- Added newly confirmed data from the game (names, quest info, shared-record defaults).
+- Reduced duplicate data kept for searches and map locations, and improved quest pin updates.
+- Updated location data and localized names.
