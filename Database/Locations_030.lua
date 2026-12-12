@@ -1,4 +1,6 @@
 EzWoWMapFinderData = EzWoWMapFinderData or {}
+local _, ns = ...
+local first = #EzWoWMapFinderData + 1
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=149410,kind="object",names={enUS="Light of Retribution"},flags=0,spawns={{0,-6681.09,-1194.03,239.47}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=149412,kind="object",names={enUS="Dwarven Brazier"},flags=0,spawns={{0,-4857.79,-1232.98,501.73}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=149413,kind="object",names={enUS="Dwarven Brazier"},flags=0,spawns={{0,-4950.79,-1025.79,501.44}}}
@@ -612,3 +614,18 @@ EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=170577,kind="object",names={enUS="
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=170578,kind="object",names={enUS="Doodad_DarkIronDwarfRune_A01"},flags=0,spawns={{230,1029.22,-257.99,-61.95}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=170579,kind="object",names={enUS="Doodad_DarkIronDwarfRune_B01"},flags=0,spawns={{230,1046.23,-241.01,-61.95}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=170580,kind="object",names={enUS="Doodad_DarkIronDwarfRune_C01"},flags=0,spawns={{230,1012.28,-274.91,-61.95}}}
+if type(ns) == "table" and ns.AddLocations then
+    ns.AddLocations(first)
+else
+    -- Standalone data readers use the original array format.
+    for i = first, #EzWoWMapFinderData do
+        local list = EzWoWMapFinderData[i].spawns
+        if type(list[1]) == "string" then
+            local raw = list[1]
+            list[1] = nil
+            for m, x, y, z in raw:gmatch("{([^,]+),([^,]+),([^,]+),([^}]+)}") do
+                list[#list + 1] = { tonumber(m), tonumber(x), tonumber(y), tonumber(z) }
+            end
+        end
+    end
+end

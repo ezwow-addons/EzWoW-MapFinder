@@ -135,7 +135,7 @@ local INSTANCE_ZONES = {
 	[209] = { uiMapID = 1446, mx = 0.390, my = 0.200, key = "Zul'Farrak" },
 	[229] = { uiMapID = 1428, mx = 0.294, my = 0.382, key = "Blackrock Spire" },
 	[230] = { uiMapID = 1427, mx = 0.348, my = 0.850, key = "Blackrock Depths" },
-	[249] = { uiMapID = 1445, mx = 0.526, my = 0.762, key = "Onyxia's Lair" },
+	[249] = { uiMapID = 1445, mx = 0.529, my = 0.776, key = "Onyxia's Lair" },
 	[289] = { uiMapID = 1422, mx = 0.694, my = 0.732, key = "Scholomance" },
 	[309] = { uiMapID = 1434, mx = 0.538, my = 0.176, key = "Zul'Gurub" },
 	[329] = { uiMapID = 1423, mx = 0.309, my = 0.166, key = "Stratholme" },
@@ -150,6 +150,9 @@ local INSTANCE_ZONES = {
 	[509] = { uiMapID = 1451, mx = 0.292, my = 0.934, key = "Ruins of Ahn'Qiraj" },
 	[531] = { uiMapID = 1451, mx = 0.286, my = 0.958, key = "Ahn'Qiraj" },
 	[533] = { uiMapID = 1423, mx = 0.394, my = 0.262, key = "Naxxramas" },
+	[2981] = { uiMapID = 2482, mx = 0.898, my = 0.327, key = "Hyjal Summit" },
+	[3052] = { uiMapID = 1452, mx = 0.498, my = 0.470, key = "The Barrow Deeps",
+		alternate = { uiMapID = 2482, mx = 0.701, my = 0.620 } },
 }
 for _, info in pairs(INSTANCE_ZONES) do
 	if not ZONE_ID_BY_KEY[info.key] then
@@ -172,6 +175,8 @@ for mapID, zKey in pairs(EXTRA_ZONE_KEY_BY_MAPID) do
 end
 
 local ZONE_NAMES = {
+	["Hyjal Summit"] = { enUS = "Hyjal Summit", koKR = "하이잘 정상" },
+	["The Barrow Deeps"] = { enUS = "The Barrow Deeps", koKR = "지하 심굴" },
 	["Darkspear Islands"] = { enUS = "Darkspear Islands", koKR = "검은창 군도" },
 	["Shen'dralas"] = { enUS = "Shen'dralas", koKR = "셴드랄라스" },
 	["Ahn'Qiraj"] = { enUS = "Ahn'Qiraj", koKR = "안퀴라즈", deDE = "Ahn'Qiraj", frFR = "Ahn'Qiraj", esES = "Ahn'Qiraj", ruRU = "Ан'Кираж", zhCN = "安其拉", zhTW = "安其拉" },
@@ -455,6 +460,7 @@ local FRIENDLY_SUBNAME_KEYWORDS = {
 }
 
 local BADGE_PREFIX_POOLS = {
+	d = "dungeon",
 	m = "normalMonster",
 	r = "rare",
 	p = "pet",
@@ -601,6 +607,41 @@ ns.WORLD_MAP_REGIONS = WORLD_MAP_REGIONS
 ns.ZONE_BOUNDS_BY_ID = ZONE_BOUNDS_BY_ID
 ns.ZONE_ID_BY_KEY = ZONE_ID_BY_KEY
 ns.INSTANCE_ZONES = INSTANCE_ZONES
+
+-- One result per outdoor door so that the selected row determines the waypoint.
+-- The third Barrow Deeps passage is inside Blackmaw Hold.
+ns.RAID_ENTRANCES = {}
+local function addRaidEntrance(instanceID, spot, aliases, koNote, enNote, koLabel, enLabel)
+	local key = INSTANCE_ZONES[instanceID].key
+	local names = ZONE_NAMES[key]
+	local labels = {}
+	for locale, name in pairs(names) do labels[locale] = name end
+	labels.koKR = koLabel or names.koKR .. " 입구"
+	labels.enUS = enLabel or names.enUS .. " Entrance"
+	ns.RAID_ENTRANCES[#ns.RAID_ENTRANCES + 1] = {
+		kind = "dungeon", names = labels, aliases = aliases,
+		entranceNote = { koKR = koNote, enUS = enNote },
+		spawns = { { -1, spot.uiMapID, spot.mx, spot.my } },
+	}
+end
+addRaidEntrance(2981, INSTANCE_ZONES[2981], { "하이잘정상입구", "하이잘입구", "공격대", "레이드", "raid" },
+	"영원의 정상 북동쪽 석문(85.3, 33.1)에서 동쪽 길을 따라가세요.",
+	"Follow the road east from the gate (85.3, 33.1) northeast of the Summit of Eternity.")
+local function barrowAliases(area, compact)
+	return { "지하심굴입구", "지하 심굴 입구", "지하굴", "지하 동굴", "공격대", "레이드", "raid",
+		"The Barrow Deeps Entrance", area, compact, "지하심굴" .. compact, "지하심굴-" .. compact }
+end
+addRaidEntrance(3052, INSTANCE_ZONES[3052], barrowAliases("얼음 동굴", "얼음동굴"),
+	"켈테릴 호수 남쪽 폐허의 석문입니다. 지하심굴-뿌리 터널은 검은아귀 요새의 바록스 블릭후프 뒤 차원문으로 이어집니다.",
+	"Take the stone doorway south of Lake Kel'Theril. The Root Tunnels connect to the portal behind Varrox Bleakhoof inside Blackmaw Hold.",
+	"지하심굴-얼음동굴", "Barrow Deeps - Ice Cavern")
+addRaidEntrance(3052, INSTANCE_ZONES[3052].alternate, barrowAliases("슬픔의 샘", "슬픔의샘"),
+	"경사로를 올라 큰 나무 밑의 석문으로 들어가세요. 슬픔의 샘 쪽 입구입니다.",
+	"Go up the ramp to the doorway under the tree for the Well of Sorrow side.",
+	"지하심굴-슬픔의 샘", "Barrow Deeps - Well of Sorrow")
+addRaidEntrance(249, INSTANCE_ZONES[249], { "오닉시아의둥지입구", "오닉시아입구", "오닉", "onyxias lair", "공격대", "레이드", "raid" },
+	"남쪽 용의 둥지에 있는 동굴입니다. 비룡불꽃 아뮬렛을 가방에 넣고 입장하세요.",
+	"Take the cave in the Wyrmbog in the south. Keep the Drakefire Amulet in your bags.")
 ns.EXTRA_ZONE_KEY_BY_MAPID = EXTRA_ZONE_KEY_BY_MAPID
 ns.ZONE_NAMES = ZONE_NAMES
 ns.CONTINENT_FALLBACK_MAP = CONTINENT_FALLBACK_MAP

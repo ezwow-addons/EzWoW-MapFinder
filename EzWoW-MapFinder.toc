@@ -30,6 +30,7 @@
 ## IconTexture: Interface\AddOns\EzWoW-MapFinder\Media\Icon
 
 Libs\EzWoWGamePad\GamePad.lua
+Libs\EzWoWSkin\Skin.lua
 Libs\EzWoWShare\Share.lua
 Libs\EzWoWWaypointArrow\WaypointArrow.lua
 Core\Init.lua

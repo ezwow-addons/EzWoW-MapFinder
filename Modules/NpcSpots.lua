@@ -74,6 +74,11 @@ end
 local byID, objByID
 
 local function buildIndex()
+    local index = ns.EntityIndex and ns.EntityIndex()
+    if index then
+        byID, objByID = index.npc, index.object
+        return
+    end
     byID, objByID = {}, {}
     for _, e in ipairs(_G.EzWoWMapFinderData or {}) do
         if type(e) == "table" and type(e.id) == "number" then

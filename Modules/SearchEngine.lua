@@ -125,21 +125,36 @@ end
 -- Some data spots are copies placed outside every zone (e.g. on islands in the
 -- open sea players can't reach); on continent and world maps they would show up
 -- in the middle of the ocean.
-local insideZoneCache = {}
+-- The bounding rectangles are static. Index them by continent instead of storing every coordinate queried.
+local zoneBoundsByInstance = {}
+for _, bounds in ipairs(ZONE_BOUNDS or {}) do
+    if bounds.mtype == 3 or bounds.mtype == 6 then
+        local zones = zoneBoundsByInstance[bounds.mapID]
+        if not zones then
+            zones = {}
+            zoneBoundsByInstance[bounds.mapID] = zones
+        end
+        zones[#zones + 1] = bounds
+    end
+end
+
+local lastZone
+local function containsPoint(bounds, wx, wy)
+    return wx >= bounds.xMin and wx <= bounds.xMax and wy >= bounds.yMin and wy <= bounds.yMax
+end
+
 local function insideKnownZone(instID, wx, wy)
-    local key = tostring(instID) .. ":" .. math.floor(wx) .. ":" .. math.floor(wy)
-    local cached = insideZoneCache[key]
-    if cached ~= nil then return cached end
-    local found = false
-    for _, zb in ipairs(ZONE_BOUNDS or {}) do
-        if zb.mapID == instID and (zb.mtype == 3 or zb.mtype == 6)
-            and wx >= zb.xMin and wx <= zb.xMax and wy >= zb.yMin and wy <= zb.yMax then
-            found = true
-            break
+    if lastZone and lastZone.mapID == instID and containsPoint(lastZone, wx, wy) then return true end
+    local zones = zoneBoundsByInstance[instID]
+    if zones then
+        for _, bounds in ipairs(zones) do
+            if containsPoint(bounds, wx, wy) then
+                lastZone = bounds
+                return true
+            end
         end
     end
-    insideZoneCache[key] = found
-    return found
+    return false
 end
 
 -- continent, world and cosmic maps (mapType 0-2)
@@ -227,6 +242,10 @@ function EntitySearchEngine.projectWorldSpawnToMap(spawn, targetMapID)
 
     if targetMapID then
         if instInfo then
+            local other = instInfo.alternate
+            if other and targetMapID == other.uiMapID then
+                return targetMapID, other.mx, other.my, instInfo.key
+            end
             if targetMapID == instInfo.uiMapID then
                 return targetMapID, instInfo.mx, instInfo.my, instInfo.key
             end
@@ -790,6 +809,7 @@ function EntitySearchEngine.acquireCategoryEntityPool(cat)
     if not SEARCH_POOLS then
         SEARCH_POOLS = {
             all = {},
+            dungeon = ns.RAID_ENTRANCES or {},
             monster = {},
             normalMonster = {},
             rare = {},
@@ -843,7 +863,7 @@ function EntitySearchEngine.acquireCategoryEntityPool(cat)
         pcall(addQuestTableEntries, SEARCH_POOLS.quest, haveQuest, byKey)
 
         local all, inAll = SEARCH_POOLS.all, {}
-        for _, entryKey in ipairs({ "monster", "npc", "object", "quest", "item" }) do
+        for _, entryKey in ipairs({ "dungeon", "monster", "npc", "object", "quest", "item" }) do
             local anchorTarget = SEARCH_POOLS[entryKey]
             for index = 1, #anchorTarget do
                 local e = anchorTarget[index]

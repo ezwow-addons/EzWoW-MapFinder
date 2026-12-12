@@ -37,6 +37,56 @@ local type, pairs, ipairs, pcall, next, setmetatable = type, pairs, ipairs, pcal
 local Shared = { active = false }
 ns.SharedData = Shared
 
+-- One entry per kind and numeric ID, shared by names, pins, loot and shops.
+-- Locations are appended a shard at a time; later additions only index the tail.
+local entries, count, source
+function ns.EntityIndex()
+    local data = _G.EzWoWMapFinderData
+    if type(data) ~= "table" then return nil end
+    if source ~= data or #data < count then
+        entries, count, source = { npc = {}, object = {}, quest = {}, item = {} }, 0, data
+    end
+    for i = count + 1, #data do
+        local row = data[i]
+        local byID = type(row) == "table" and entries[row.kind]
+        if byID and type(row.id) == "number" and (not byID[row.id] or row.kind == "quest") then
+            byID[row.id] = row
+        end
+    end
+    count = #data
+    return entries
+end
+
+-- Only immutable item and quest locations use this path. Keep a small
+-- working set, and reuse any list still held by an active map or pin.
+local decoded, recent, cursor = setmetatable({}, { __mode = "v" }), {}, 0
+local packed = {
+    __index = function(row, key)
+        if key ~= "spawns" then return nil end
+        local points = decoded[row]
+        if points then return points end
+        points = {}
+        for m, x, y, z in row.packedSpawns:gmatch("{([^,]+),([^,]+),([^,]+),([^}]+)}") do
+            points[#points + 1] = { tonumber(m), tonumber(x), tonumber(y), tonumber(z) }
+        end
+        cursor = cursor % 256 + 1
+        recent[cursor], decoded[row] = points, points
+        return points
+    end,
+}
+
+function ns.AddLocations(first)
+    local data = _G.EzWoWMapFinderData
+    for i = first, #data do
+        local row = data[i]
+        if type(row.spawns[1]) == "string" then
+            row.packedSpawns, row.spawns = row.spawns[1], nil
+            setmetatable(row, packed)
+        end
+    end
+    ns.EntityIndex()
+end
+
 local FORMAT_VERSION = 2
 -- order of the built-in Locations files
 local ENTRY_KINDS = { "item", "npc", "object", "quest" }
@@ -164,25 +214,31 @@ end
 -- Built-in name tables of languages that are neither Korean nor the client's: dropped when the
 -- shared module of that language can be loaded (UseLocale loads it when the language is picked).
 -- Kept when EzWoW - Data is not installed: a built-in table can't be read again without a reload.
-local function dropUnusedBuiltInNames(D)
-    local translations = _G.EzWoWMapFinderTranslations
-    if not D or type(translations) ~= "table" then return end
+-- Avoid constructing a locale table just to discard it a few files later.
+function Shared.DeferBundledLocale(loc)
+    local D = api()
+    if not D or loc == "koKR" then return false end
     local ok, client = pcall(D.ClientLocale)
-    if not ok or type(client) ~= "string" then return end
+    if not ok or type(client) ~= "string" or loc == client then return false end
+    local checked, available = pcall(D.CanLoad, "Names-" .. loc)
+    if not checked or not available then return false end
+    lazyLocales[loc] = true
+    return true
+end
+
+local function dropUnusedBuiltInNames()
+    local translations = _G.EzWoWMapFinderTranslations
+    if type(translations) ~= "table" then return end
     for _, loc in ipairs(NAME_LOCALES) do
-        if loc ~= "koKR" and loc ~= client and type(translations[loc]) == "table" then
-            local okLoad, canLoad = pcall(D.CanLoad, "Names-" .. loc)
-            if okLoad and canLoad then
-                translations[loc] = {}
-                lazyLocales[loc] = true
-            end
+        if type(translations[loc]) == "table" and not lazyLocales[loc] and Shared.DeferBundledLocale(loc) then
+            translations[loc] = {}
         end
     end
 end
 
 function Shared.AfterNames()
     if not Shared.active then
-        dropUnusedBuiltInNames(api())
+        dropUnusedBuiltInNames()
         return
     end
     local D = api()

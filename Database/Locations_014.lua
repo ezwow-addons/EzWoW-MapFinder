@@ -1,4 +1,6 @@
 EzWoWMapFinderData = EzWoWMapFinderData or {}
+local _, ns = ...
+local first = #EzWoWMapFinderData + 1
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=3140,kind="npc",names={enUS="Lar Prowltusk"},flags=2,spawns={{1,-774.77,-4830.36,19.83}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=3141,kind="npc",names={enUS="Makrura Elder"},flags=0,spawns={{1,1349.02,-5083.3,-11.26},{1,1239.39,-5124.41,-6.96},{1,984.69,-5192.07,-7.13},{1,445.54,-5186.74,-12.2},{1,877.41,-5154.16,-7.11},{1,1200.39,-5153.47,-8.25},{1,1477.16,-5004.15,-25.36},{1,1448.58,-5054.85,-14.11},{1,1275.76,-5072.65,-4.58},{1,752.53,-5147.15,-7.34},{1,1156.57,-5158.04,-6.95},{1,1079.11,-5149.71,-9.53}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=3142,kind="npc",names={enUS="Orgnil Soulscar"},flags=2,spawns={{1,287.26,-4724.88,13.21}}}
@@ -612,3 +614,18 @@ EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=3887,kind="npc",names={enUS="Baron
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=3888,kind="npc",names={enUS="Korra"},flags=0,spawns={{1,2768.44,-411.1,111.46}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=3890,kind="npc",names={enUS="Brakgul Deathbringer"},flags=2049,spawns={{1,1990.41,-4794.15,55.9}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=3891,kind="npc",names={enUS="Teronis' Corpse"},flags=2,spawns={{1,3045.78,528.71,4.95}}}
+if type(ns) == "table" and ns.AddLocations then
+    ns.AddLocations(first)
+else
+    -- Standalone data readers use the original array format.
+    for i = first, #EzWoWMapFinderData do
+        local list = EzWoWMapFinderData[i].spawns
+        if type(list[1]) == "string" then
+            local raw = list[1]
+            list[1] = nil
+            for m, x, y, z in raw:gmatch("{([^,]+),([^,]+),([^,]+),([^}]+)}") do
+                list[#list + 1] = { tonumber(m), tonumber(x), tonumber(y), tonumber(z) }
+            end
+        end
+    end
+end

@@ -1,4 +1,6 @@
 EzWoWMapFinderData = EzWoWMapFinderData or {}
+local _, ns = ...
+local first = #EzWoWMapFinderData + 1
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=177130,kind="object",names={enUS="Stormrage Barrow Dens"},flags=0,spawns={{1,7811.76,-2309.91,454.41}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=177131,kind="object",names={enUS="Kel'Theril"},flags=0,spawns={{1,6500.37,-2444.44,574.97}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=177132,kind="object",names={enUS="Starfall Village"},flags=0,spawns={{1,6500.39,-2444.46,574.35}}}
@@ -612,3 +614,18 @@ EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=179863,kind="object",names={enUS="
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=179864,kind="object",names={enUS="Anvil"},flags=0,spawns={{1,6697.86,-4642.63,721.05}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=179871,kind="object",names={enUS="Speed Buff"},flags=0,spawns={{489,1449.93,1470.71,342.63},{489,1005.17,1447.95,335.9},{529,1185.71,1185.24,-56.36},{529,1146.62,816.94,-98.49},{529,990.75,1008.18,-42.6},{529,807.46,1189.16,11.92},{529,817.66,843.34,-56.54}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=179879,kind="object",names={enUS="Orb of Command"},flags=0,spawns={{0,-7662.91,-1218.73,287.79}}}
+if type(ns) == "table" and ns.AddLocations then
+    ns.AddLocations(first)
+else
+    -- Standalone data readers use the original array format.
+    for i = first, #EzWoWMapFinderData do
+        local list = EzWoWMapFinderData[i].spawns
+        if type(list[1]) == "string" then
+            local raw = list[1]
+            list[1] = nil
+            for m, x, y, z in raw:gmatch("{([^,]+),([^,]+),([^,]+),([^}]+)}") do
+                list[#list + 1] = { tonumber(m), tonumber(x), tonumber(y), tonumber(z) }
+            end
+        end
+    end
+end

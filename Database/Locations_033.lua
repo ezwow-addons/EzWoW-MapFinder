@@ -1,4 +1,6 @@
 EzWoWMapFinderData = EzWoWMapFinderData or {}
+local _, ns = ...
+local first = #EzWoWMapFinderData + 1
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=176042,kind="object",names={enUS="Subway Bench"},flags=0,spawns={{369,-61.46,-0.55,-4.29}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=176043,kind="object",names={enUS="Subway Bench"},flags=0,spawns={{369,-61.65,-13.85,-4.29}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=176044,kind="object",names={enUS="Subway Bench"},flags=0,spawns={{369,-61.65,19.0,-4.29}}}
@@ -612,3 +614,18 @@ EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=177126,kind="object",names={enUS="
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=177127,kind="object",names={enUS="Nighthaven"},flags=0,spawns={{1,7811.78,-2309.92,455.63}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=177128,kind="object",names={enUS="Felwood"},flags=0,spawns={{1,7811.72,-2309.84,455.57}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=177129,kind="object",names={enUS="Shrine of Remulos"},flags=0,spawns={{1,7811.76,-2309.84,455.62}}}
+if type(ns) == "table" and ns.AddLocations then
+    ns.AddLocations(first)
+else
+    -- Standalone data readers use the original array format.
+    for i = first, #EzWoWMapFinderData do
+        local list = EzWoWMapFinderData[i].spawns
+        if type(list[1]) == "string" then
+            local raw = list[1]
+            list[1] = nil
+            for m, x, y, z in raw:gmatch("{([^,]+),([^,]+),([^,]+),([^}]+)}") do
+                list[#list + 1] = { tonumber(m), tonumber(x), tonumber(y), tonumber(z) }
+            end
+        end
+    end
+end

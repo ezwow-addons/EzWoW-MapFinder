@@ -1,256 +1,258 @@
 EzWoWMapFinderData = EzWoWMapFinderData or {}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22730,kind="item",names={enUS="Eyestalk Waist Cord"},flags=0,spawns={{531,-8578.65,1985.85,100.3}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22731,kind="item",names={enUS="Cloak of the Devoured"},flags=0,spawns={{531,-8578.65,1985.85,100.3}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22732,kind="item",names={enUS="Mark of C'Thun"},flags=0,spawns={{531,-8578.65,1985.85,100.3}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22733,kind="item",names={enUS="Staff Head of Atiesh"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22734,kind="item",names={enUS="Base of Atiesh"},flags=0,spawns={{531,-8578.65,1985.85,100.3}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22740,kind="item",names={enUS="Outrider's Leather Pants"},flags=0,spawns={{1,1046.54,-2104.31,123.06}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22741,kind="item",names={enUS="Outrider's Lizardhide Pants"},flags=0,spawns={{1,1046.54,-2104.31,123.06}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22747,kind="item",names={enUS="Outrider's Silk Leggings"},flags=0,spawns={{1,1046.54,-2104.31,123.06}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22748,kind="item",names={enUS="Sentinel's Chain Leggings"},flags=0,spawns={{1,1449.63,-1845.65,126.35}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22749,kind="item",names={enUS="Sentinel's Leather Pants"},flags=0,spawns={{1,1449.63,-1845.65,126.35}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22750,kind="item",names={enUS="Sentinel's Lizardhide Pants"},flags=0,spawns={{1,1449.63,-1845.65,126.35}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22752,kind="item",names={enUS="Sentinel's Silk Leggings"},flags=0,spawns={{1,1449.63,-1845.65,126.35}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22753,kind="item",names={enUS="Sentinel's Lamellar Legguards"},flags=0,spawns={{1,1449.63,-1845.65,126.35}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22766,kind="item",names={enUS="Plans: Ironvine Breastplate"},flags=0,spawns={{1,-6860.93,753.04,42.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22767,kind="item",names={enUS="Plans: Ironvine Gloves"},flags=0,spawns={{1,-6860.93,753.04,42.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22768,kind="item",names={enUS="Plans: Ironvine Belt"},flags=0,spawns={{1,-6860.93,753.04,42.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22769,kind="item",names={enUS="Pattern: Bramblewood Belt"},flags=0,spawns={{1,-7114.81,357.94,26.38}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22770,kind="item",names={enUS="Pattern: Bramblewood Boots"},flags=0,spawns={{1,-7114.81,357.94,26.38}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22771,kind="item",names={enUS="Pattern: Bramblewood Helm"},flags=0,spawns={{1,-7114.81,357.94,26.38}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22772,kind="item",names={enUS="Pattern: Sylvan Shoulders"},flags=0,spawns={{1,-6802.31,800.04,51.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22773,kind="item",names={enUS="Pattern: Sylvan Crown"},flags=0,spawns={{1,-6802.31,800.04,51.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22774,kind="item",names={enUS="Pattern: Sylvan Vest"},flags=0,spawns={{1,-6802.31,800.04,51.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22798,kind="item",names={enUS="Might of Menethil"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22799,kind="item",names={enUS="Soulseeker"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22800,kind="item",names={enUS="Brimstone Staff"},flags=0,spawns={{533,2909.43,-3999.46,274.28}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22801,kind="item",names={enUS="Spire of Twilight"},flags=0,spawns={{533,3508.02,-2931.33,303.01}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22802,kind="item",names={enUS="Kingsfall"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22803,kind="item",names={enUS="Midnight Haze"},flags=0,spawns={{533,3253.28,-3310.71,292.68}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22804,kind="item",names={enUS="Maexxna's Fang"},flags=0,spawns={{533,3503.04,-3919.22,297.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22806,kind="item",names={enUS="Widow's Remorse"},flags=0,spawns={{533,3353.25,-3620.1,261.08}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22807,kind="item",names={enUS="Wraith Blade"},flags=0,spawns={{533,3503.04,-3919.22,297.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22808,kind="item",names={enUS="The Castigator"},flags=0,spawns={{533,3508.02,-2931.33,303.01}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22809,kind="item",names={enUS="Maul of the Redeemed Crusader"},flags=0,spawns={{533,2516.59,-2946.82,245.55}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22810,kind="item",names={enUS="Toxin Injector"},flags=0,spawns={{533,3253.28,-3310.71,292.68}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22811,kind="item",names={enUS="Soulstring"},flags=0,spawns={{533,2516.59,-2946.82,245.55}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22812,kind="item",names={enUS="Nerubian Slavemaker"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22813,kind="item",names={enUS="Claymore of Unholy Might"},flags=0,spawns={{533,3283.09,-3156.96,297.79}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22815,kind="item",names={enUS="Severance"},flags=0,spawns={{533,3308.46,-3232.08,294.24}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22816,kind="item",names={enUS="Hatchet of Sundered Bone"},flags=0,spawns={{533,2677.99,-3485.05,261.29}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22818,kind="item",names={enUS="The Plague Bearer"},flags=0,spawns={{533,3308.46,-3232.08,294.24}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22819,kind="item",names={enUS="Shield of Condemnation"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22820,kind="item",names={enUS="Wand of Fates"},flags=0,spawns={{533,3308.46,-3232.08,294.24}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22821,kind="item",names={enUS="Doomfinger"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22843,kind="item",names={enUS="Blood Guard's Chain Greaves"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22852,kind="item",names={enUS="Blood Guard's Dragonhide Treads"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22855,kind="item",names={enUS="Blood Guard's Dreadweave Walkers"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22856,kind="item",names={enUS="Blood Guard's Leather Walkers"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22857,kind="item",names={enUS="Blood Guard's Mail Greaves"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22858,kind="item",names={enUS="Blood Guard's Plate Greaves"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22859,kind="item",names={enUS="Blood Guard's Satin Walkers"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22860,kind="item",names={enUS="Blood Guard's Silk Walkers"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22862,kind="item",names={enUS="Blood Guard's Chain Vices"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22863,kind="item",names={enUS="Blood Guard's Dragonhide Grips"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22864,kind="item",names={enUS="Blood Guard's Leather Grips"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22865,kind="item",names={enUS="Blood Guard's Dreadweave Handwraps"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22867,kind="item",names={enUS="Blood Guard's Mail Vices"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22868,kind="item",names={enUS="Blood Guard's Plate Gauntlets"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22869,kind="item",names={enUS="Blood Guard's Satin Handwraps"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22870,kind="item",names={enUS="Blood Guard's Silk Handwraps"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22872,kind="item",names={enUS="Legionnaire's Plate Hauberk"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22873,kind="item",names={enUS="Legionnaire's Plate Leggings"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22874,kind="item",names={enUS="Legionnaire's Chain Hauberk"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22875,kind="item",names={enUS="Legionnaire's Chain Legguards"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22876,kind="item",names={enUS="Legionnaire's Mail Hauberk"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22877,kind="item",names={enUS="Legionnaire's Dragonhide Chestpiece"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22878,kind="item",names={enUS="Legionnaire's Dragonhide Leggings"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22879,kind="item",names={enUS="Legionnaire's Leather Chestpiece"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22880,kind="item",names={enUS="Legionnaire's Leather Legguards"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22881,kind="item",names={enUS="Legionnaire's Dreadweave Legguards"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22882,kind="item",names={enUS="Legionnaire's Satin Legguards"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22883,kind="item",names={enUS="Legionnaire's Silk Legguards"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22884,kind="item",names={enUS="Legionnaire's Dreadweave Tunic"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22885,kind="item",names={enUS="Legionnaire's Satin Tunic"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22886,kind="item",names={enUS="Legionnaire's Silk Tunic"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22887,kind="item",names={enUS="Legionnaire's Mail Legguards"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22890,kind="item",names={enUS="Tome of Frost Ward V"},flags=0,spawns={{1,2622.22,-5977.93,100.76}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22892,kind="item",names={enUS="Dim Necrotic Stone"},flags=0,spawns={{0,-9226.02,355.32,73.57},{1,-1578.75,46.79,-0.28},{1,9976.3,1942.98,1326.32},{0,2040.02,326.79,49.74},{1,1245.25,-4385.99,28.42},{0,-5127.95,-672.58,408.15},{0,-9045.26,322.61,93.52},{1,9925.14,1820.71,1324.91},{0,-5193.12,-558.7,396.16},{1,1174.92,-4283.89,20.75},{1,-1473.9,7.46,26.55},{0,-9207.43,254.06,73.7},{0,-9153.51,409.59,92.59},{0,1955.65,342.09,39.4},{1,-1488.16,90.97,6.65},{0,-9128.23,322.5,93.56},{1,9872.9,1883.79,1325.45},{0,-5193.39,-638.08,402.87},{1,1176.26,-4357.65,26.9},{1,-1541.32,-22.45,13.2},{1,1242.56,-4308.21,28.43},{0,1989.75,277.59,46.5},{0,-5125.79,-573.42,402.44},{1,9943.21,1888.18,1326.98},{1,-1522.45,42.59,10.25},{0,-9206.31,426.36,89.42},{1,9924.21,1959.22,1339.25},{0,-5144.27,-622.65,396.52},{0,-9208.7,307.14,74.76},{1,-1543.07,89.15,-1.02}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22897,kind="item",names={enUS="Tome of Conjure Food VII"},flags=0,spawns={{329,3455.96,-3103.41,136.54}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22935,kind="item",names={enUS="Touch of Frost"},flags=0,spawns={{533,3316.47,-3476.23,287.26}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22936,kind="item",names={enUS="Wristguards of Vengeance"},flags=0,spawns={{533,3316.47,-3476.23,287.26}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22937,kind="item",names={enUS="Gem of Nerubis"},flags=0,spawns={{533,3316.47,-3476.23,287.26}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22938,kind="item",names={enUS="Cryptfiend Silk Cloak"},flags=0,spawns={{533,3316.47,-3476.23,287.26}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22939,kind="item",names={enUS="Band of Unanswered Prayers"},flags=0,spawns={{533,3316.47,-3476.23,287.26}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22940,kind="item",names={enUS="Icebane Pauldrons"},flags=0,spawns={{533,3353.25,-3620.1,261.08}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22941,kind="item",names={enUS="Polar Shoulder Pads"},flags=0,spawns={{533,3353.25,-3620.1,261.08}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22942,kind="item",names={enUS="The Widow's Embrace"},flags=0,spawns={{533,3353.25,-3620.1,261.08}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22943,kind="item",names={enUS="Malice Stone Pendant"},flags=0,spawns={{533,3353.25,-3620.1,261.08}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22947,kind="item",names={enUS="Pendant of Forgotten Names"},flags=0,spawns={{533,3503.04,-3919.22,297.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22954,kind="item",names={enUS="Kiss of the Spider"},flags=0,spawns={{533,3503.04,-3919.22,297.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22960,kind="item",names={enUS="Cloak of Suturing"},flags=0,spawns={{533,3308.46,-3232.08,294.24}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22961,kind="item",names={enUS="Band of Reanimation"},flags=0,spawns={{533,3308.46,-3232.08,294.24}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22967,kind="item",names={enUS="Icy Scale Spaulders"},flags=0,spawns={{533,3253.28,-3310.71,292.68}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22968,kind="item",names={enUS="Glacial Mantle"},flags=0,spawns={{533,3253.28,-3310.71,292.68}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22981,kind="item",names={enUS="Gluth's Missing Collar"},flags=0,spawns={{533,3283.09,-3156.96,297.79}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22983,kind="item",names={enUS="Rime Covered Mantle"},flags=0,spawns={{533,3283.09,-3156.96,297.79}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22988,kind="item",names={enUS="The End of Dreams"},flags=0,spawns={{533,3253.28,-3310.71,292.68}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22994,kind="item",names={enUS="Digested Hand of Power"},flags=0,spawns={{533,3283.09,-3156.96,297.79}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23000,kind="item",names={enUS="Plated Abomination Ribcage"},flags=0,spawns={{533,3508.02,-2931.33,303.01}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23001,kind="item",names={enUS="Eye of Diminution"},flags=0,spawns={{533,3508.02,-2931.33,303.01}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23004,kind="item",names={enUS="Idol of Longevity"},flags=0,spawns={{533,2755.56,-3098.04,267.86}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23005,kind="item",names={enUS="Totem of Flowing Water"},flags=0,spawns={{533,2677.99,-3485.05,261.29}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23006,kind="item",names={enUS="Libram of Light"},flags=0,spawns={{533,2677.99,-3485.05,261.29}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23009,kind="item",names={enUS="Wand of the Whispering Dead"},flags=0,spawns={{533,2755.56,-3098.04,267.86}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23014,kind="item",names={enUS="Iblis, Blade of the Fallen Seraph"},flags=0,spawns={{533,2755.56,-3098.04,267.86}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23017,kind="item",names={enUS="Veil of Eclipse"},flags=0,spawns={{533,2755.56,-3098.04,267.86}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23018,kind="item",names={enUS="Signet of the Fallen Defender"},flags=0,spawns={{533,2755.56,-3098.04,267.86}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23019,kind="item",names={enUS="Icebane Helmet"},flags=0,spawns={{533,2795.29,-3708.85,276.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23020,kind="item",names={enUS="Polar Helmet"},flags=0,spawns={{533,2642.2,-3388.39,285.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23021,kind="item",names={enUS="The Soul Harvester's Bindings"},flags=0,spawns={{533,2642.2,-3388.39,285.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23023,kind="item",names={enUS="Sadist's Collar"},flags=0,spawns={{533,2642.2,-3388.39,285.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23025,kind="item",names={enUS="Seal of the Damned"},flags=0,spawns={{533,2516.59,-2946.82,245.55}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23027,kind="item",names={enUS="Warmth of Forgiveness"},flags=0,spawns={{533,2516.59,-2946.82,245.55}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23028,kind="item",names={enUS="Hailstone Band"},flags=0,spawns={{533,2677.99,-3485.05,261.29}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23029,kind="item",names={enUS="Noth's Frigid Heart"},flags=0,spawns={{533,2677.99,-3485.05,261.29}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23030,kind="item",names={enUS="Cloak of the Scourge"},flags=0,spawns={{533,2677.99,-3485.05,261.29}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23031,kind="item",names={enUS="Band of the Inevitable"},flags=0,spawns={{533,2677.99,-3485.05,261.29}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23032,kind="item",names={enUS="Glacial Headdress"},flags=0,spawns={{533,2642.2,-3388.39,285.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23033,kind="item",names={enUS="Icy Scale Coif"},flags=0,spawns={{533,2795.29,-3708.85,276.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23035,kind="item",names={enUS="Preceptor's Hat"},flags=0,spawns={{533,2795.29,-3708.85,276.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23036,kind="item",names={enUS="Necklace of Necropsy"},flags=0,spawns={{533,2795.29,-3708.85,276.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23037,kind="item",names={enUS="Ring of Spiritual Fervor"},flags=0,spawns={{533,2909.43,-3999.46,274.28}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23038,kind="item",names={enUS="Band of Unnatural Forces"},flags=0,spawns={{533,2909.43,-3999.46,274.28}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23039,kind="item",names={enUS="The Eye of Nerub"},flags=0,spawns={{533,2909.43,-3999.46,274.28}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23042,kind="item",names={enUS="Loatheb's Reflection"},flags=0,spawns={{533,2909.43,-3999.46,274.28}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23053,kind="item",names={enUS="Stormrage's Talisman of Seething"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23054,kind="item",names={enUS="Gressil, Dawn of Ruin"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23055,kind="item",names={enUS="Word of Thawing"},flags=0,spawns={{533,2932.04,-3521.47,297.42},{533,3482.52,-3128.99,294.67},{533,2672.42,-2980.3,240.54},{533,3479.1,-3751.97,294.66},{533,2528.51,-3738.34,294.67},{533,3095.57,-2980.92,267.76},{533,3100.27,-3915.21,267.59},{533,2527.65,-3338.24,267.6},{533,3202.71,-3306.62,292.68},{533,2787.71,-3891.92,283.63},{533,3213.0,-3602.33,287.18},{533,2877.22,-3152.82,273.87},{533,3452.43,-3503.11,267.76},{533,3310.4,-2989.6,294.67},{533,3310.0,-3882.32,294.66},{533,2527.89,-3127.86,240.54},{533,2733.12,-3490.58,262.15},{533,2708.77,-3254.22,267.73},{533,2531.09,-3528.93,267.6},{533,3453.7,-3307.19,267.68},{533,2848.77,-2974.11,267.68},{533,3004.58,-3252.08,294.15},{533,3363.16,-3649.0,259.08},{533,2837.3,-3333.04,300.45},{533,2936.49,-3883.08,268.14},{533,3076.99,-3543.55,287.16},{533,2648.41,-3848.37,294.74},{533,3124.71,-3120.88,293.35},{533,3138.52,-3778.58,274.03},{533,3086.04,-3386.8,298.4}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23056,kind="item",names={enUS="Hammer of the Twisting Nether"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23057,kind="item",names={enUS="Gem of Trapped Innocents"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23059,kind="item",names={enUS="Ring of the Dreadnaught"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23060,kind="item",names={enUS="Bonescythe Ring"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23061,kind="item",names={enUS="Ring of Faith"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23062,kind="item",names={enUS="Frostfire Ring"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23063,kind="item",names={enUS="Plagueheart Ring"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23064,kind="item",names={enUS="Ring of the Dreamwalker"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23065,kind="item",names={enUS="Ring of the Earthshatterer"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23066,kind="item",names={enUS="Ring of Redemption"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23067,kind="item",names={enUS="Ring of the Cryptstalker"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23068,kind="item",names={enUS="Legplates of Carnage"},flags=0,spawns={{533,2795.29,-3708.85,276.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23069,kind="item",names={enUS="Necro-Knight's Garb"},flags=0,spawns={{533,3427.51,-3607.61,267.76},{533,2536.12,-3205.72,240.55},{533,2774.89,-3885.45,289.17},{533,3177.03,-2965.29,267.76},{533,3171.97,-3905.79,267.67},{533,3459.57,-3209.24,287.77},{533,2536.56,-3609.99,267.75},{533,2803.07,-2968.68,246.61},{533,3467.94,-3654.33,285.04},{533,3232.23,-2984.38,287.96},{533,2572.66,-3654.74,285.25},{533,2575.57,-3247.1,254.44},{533,2820.6,-3868.79,267.67},{533,3171.23,-3860.22,267.67},{533,3472.53,-3251.75,267.76},{533,3173.02,-3007.77,267.76},{533,2788.32,-3005.07,240.56},{533,2834.38,-2985.18,262.16},{533,3460.86,-3620.38,267.76},{533,3438.73,-3247.45,267.76},{533,2574.61,-3627.24,270.79},{533,2815.63,-3894.83,268.9},{533,2551.16,-3658.94,287.46},{533,3449.12,-3660.24,287.96},{533,2787.71,-3891.92,283.63},{533,2798.51,-3000.05,244.19},{533,3450.66,-3202.31,290.26},{533,3469.97,-3241.55,270.71},{533,3178.83,-3862.77,267.67},{533,3226.6,-2978.87,285.74}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23070,kind="item",names={enUS="Leggings of Polarity"},flags=0,spawns={{533,3508.02,-2931.33,303.01}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23071,kind="item",names={enUS="Leggings of Apocalypse"},flags=0,spawns={{533,2516.59,-2946.82,245.55}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23073,kind="item",names={enUS="Boots of Displacement"},flags=0,spawns={{533,2642.2,-3388.39,285.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23075,kind="item",names={enUS="Death's Bargain"},flags=0,spawns={{533,3283.09,-3156.96,297.79}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23124,kind="item",names={enUS="Staff of Balzaphon"},flags=0,spawns={{329,3733.27,-3480.11,131.04}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23125,kind="item",names={enUS="Chains of the Lich"},flags=0,spawns={{329,3733.27,-3480.11,131.04}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23126,kind="item",names={enUS="Waistband of Balzaphon"},flags=0,spawns={{329,3733.27,-3480.11,131.04}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23127,kind="item",names={enUS="Cloak of Revanchion"},flags=0,spawns={{429,-106.3,551.28,-4.4}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23128,kind="item",names={enUS="The Shadow's Grasp"},flags=0,spawns={{429,-106.3,551.28,-4.4}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23129,kind="item",names={enUS="Bracers of Mending"},flags=0,spawns={{429,-106.3,551.28,-4.4}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23132,kind="item",names={enUS="Lord Blackwood's Blade"},flags=0,spawns={{289,200.2,150.84,109.88}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23139,kind="item",names={enUS="Lord Blackwood's Buckler"},flags=0,spawns={{289,200.2,150.84,109.88}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23156,kind="item",names={enUS="Blackwood's Thigh"},flags=0,spawns={{289,200.2,150.84,109.88}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23160,kind="item",names={enUS="Friendship Bread"},flags=0,spawns={{0,-8621.17,744.42,96.86},{1,-6856.12,708.38,43.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23161,kind="item",names={enUS="Freshly-Squeezed Lemonade"},flags=0,spawns={{0,-8621.17,744.42,96.86},{1,-6856.12,708.38,43.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23171,kind="item",names={enUS="The Axe of Severing"},flags=0,spawns={{33,-225.13,2302.95,94.76}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23173,kind="item",names={enUS="Abomination Skin Leggings"},flags=0,spawns={{33,-225.13,2302.95,94.76}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23177,kind="item",names={enUS="Lady Falther'ess' Finger"},flags=0,spawns={{129,2583.18,695.86,56.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23178,kind="item",names={enUS="Mantle of Lady Falther'ess"},flags=0,spawns={{129,2583.18,695.86,56.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23197,kind="item",names={enUS="Idol of the Moon"},flags=0,spawns={{1,-8506.98,-2536.04,43.3},{1,-7828.52,934.79,-0.4},{1,-7630.52,1323.37,2.62},{1,-7326.09,1304.46,7.23},{1,-7302.47,600.01,1.14},{1,-6784.24,1234.61,6.29},{1,-6605.68,1801.24,0.28},{1,-7403.7,821.94,1.45},{1,-4382.33,243.59,25.58},{1,-7173.66,-3795.38,8.47},{1,-7381.78,-4027.6,9.01},{1,-7570.78,-4490.73,9.01},{1,-8636.91,-3797.3,21.51},{1,-7305.97,-3206.02,9.64},{1,-7402.15,-3640.85,9.44},{1,-7818.68,-3306.44,62.74},{1,-6846.83,202.21,3.25},{1,-7849.5,1764.16,-0.21},{1,-7426.78,332.49,8.83},{1,-7131.6,1450.79,2.81}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23198,kind="item",names={enUS="Idol of Brutality"},flags=0,spawns={{329,3663.23,-3619.14,137.98},{1,-8506.98,-2536.04,43.3},{1,-7828.52,934.79,-0.4},{1,-7630.52,1323.37,2.62},{1,-7326.09,1304.46,7.23},{1,-7302.47,600.01,1.14},{1,-6784.24,1234.61,6.29},{1,-6605.68,1801.24,0.28},{1,-7403.7,821.94,1.45},{1,-4382.33,243.59,25.58},{1,-7173.66,-3795.38,8.47},{1,-7381.78,-4027.6,9.01},{1,-7570.78,-4490.73,9.01},{1,-8636.91,-3797.3,21.51},{1,-7305.97,-3206.02,9.64},{1,-7402.15,-3640.85,9.44},{1,-7818.68,-3306.44,62.74},{1,-6846.83,202.21,3.25},{1,-7849.5,1764.16,-0.21},{1,-7426.78,332.49,8.83},{1,-7131.6,1450.79,2.81}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23199,kind="item",names={enUS="Totem of the Storm"},flags=0,spawns={{1,-8506.98,-2536.04,43.3},{1,-7828.52,934.79,-0.4},{1,-7630.52,1323.37,2.62},{1,-7326.09,1304.46,7.23},{1,-7302.47,600.01,1.14},{1,-6784.24,1234.61,6.29},{1,-6605.68,1801.24,0.28},{1,-7403.7,821.94,1.45},{1,-4382.33,243.59,25.58},{1,-7173.66,-3795.38,8.47},{1,-7381.78,-4027.6,9.01},{1,-7570.78,-4490.73,9.01},{1,-8636.91,-3797.3,21.51},{1,-7305.97,-3206.02,9.64},{1,-7402.15,-3640.85,9.44},{1,-7818.68,-3306.44,62.74},{1,-6846.83,202.21,3.25},{1,-7849.5,1764.16,-0.21},{1,-7426.78,332.49,8.83},{1,-7131.6,1450.79,2.81}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23200,kind="item",names={enUS="Totem of Sustaining"},flags=0,spawns={{289,178.72,-91.02,70.86}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23201,kind="item",names={enUS="Libram of Divinity"},flags=0,spawns={{289,178.72,-91.02,70.86}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23203,kind="item",names={enUS="Libram of Fervor"},flags=0,spawns={{1,-8506.98,-2536.04,43.3},{1,-7828.52,934.79,-0.4},{1,-7630.52,1323.37,2.62},{1,-7326.09,1304.46,7.23},{1,-7302.47,600.01,1.14},{1,-6784.24,1234.61,6.29},{1,-6605.68,1801.24,0.28},{1,-7403.7,821.94,1.45},{1,-4382.33,243.59,25.58},{1,-7173.66,-3795.38,8.47},{1,-7381.78,-4027.6,9.01},{1,-7570.78,-4490.73,9.01},{1,-8636.91,-3797.3,21.51},{1,-7305.97,-3206.02,9.64},{1,-7402.15,-3640.85,9.44},{1,-7818.68,-3306.44,62.74},{1,-6846.83,202.21,3.25},{1,-7849.5,1764.16,-0.21},{1,-7426.78,332.49,8.83},{1,-7131.6,1450.79,2.81}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23219,kind="item",names={enUS="Girdle of the Mentor"},flags=0,spawns={{533,2755.56,-3098.04,267.86}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23220,kind="item",names={enUS="Crystal Webbed Robe"},flags=0,spawns={{533,3503.04,-3919.22,297.6}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23221,kind="item",names={enUS="Misplaced Servo Arm"},flags=0,spawns={{533,3101.95,-3883.86,267.59},{533,3453.53,-3739.18,294.66},{533,3310.0,-3882.32,294.66},{533,3453.54,-3530.66,267.59},{533,2556.06,-3338.6,267.6},{533,2556.3,-3128.22,240.54},{533,2699.83,-2984.99,240.54},{533,2909.61,-2985.24,267.6},{533,3453.39,-3338.29,267.6},{533,3453.59,-3128.38,294.67},{533,3310.4,-2989.6,294.67},{533,3102.75,-2985.11,267.6},{533,2556.38,-3528.95,267.6},{533,2700.12,-3882.46,294.67},{533,2556.93,-3738.71,294.67},{533,2708.77,-3254.22,267.73},{533,2712.29,-3256.13,267.74},{533,2712.7,-3180.11,267.61},{533,2708.13,-3174.65,267.61},{533,2691.04,-3216.55,267.61},{533,2681.25,-3215.83,267.61},{533,2734.57,-3221.58,267.62},{533,2724.37,-3219.95,267.61},{533,2707.62,-3244.26,267.68},{533,2703.69,-3240.64,267.67},{533,3000.67,-3251.03,294.15},{533,2980.71,-3202.21,294.15},{533,3025.94,-3139.97,294.16},{533,3061.54,-3106.2,294.16},{533,3105.27,-3085.36,294.16}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23237,kind="item",names={enUS="Ring of the Eternal Flame"},flags=0,spawns={{533,2708.77,-3254.22,267.73},{533,2712.29,-3256.13,267.74},{533,2712.7,-3180.11,267.61},{533,2708.13,-3174.65,267.61},{533,2691.04,-3216.55,267.61},{533,2681.25,-3215.83,267.61},{533,2734.57,-3221.58,267.62},{533,2724.37,-3219.95,267.61},{533,2707.62,-3244.26,267.68},{533,2703.69,-3240.64,267.67}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23243,kind="item",names={enUS="Champion's Plate Shoulders"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23244,kind="item",names={enUS="Champion's Plate Helm"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23250,kind="item",names={enUS="Prismatic Shell"},flags=0,spawns={{1,3547.77,-5357.27,107.56}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23251,kind="item",names={enUS="Champion's Chain Helm"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23252,kind="item",names={enUS="Champion's Chain Shoulders"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23253,kind="item",names={enUS="Champion's Dragonhide Headguard"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23254,kind="item",names={enUS="Champion's Dragonhide Shoulders"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23255,kind="item",names={enUS="Champion's Dreadweave Cowl"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23256,kind="item",names={enUS="Champion's Dreadweave Spaulders"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23257,kind="item",names={enUS="Champion's Leather Helm"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23258,kind="item",names={enUS="Champion's Leather Shoulders"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23259,kind="item",names={enUS="Champion's Mail Headguard"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23260,kind="item",names={enUS="Champion's Mail Pauldrons"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23261,kind="item",names={enUS="Champion's Satin Hood"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23262,kind="item",names={enUS="Champion's Satin Mantle"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23263,kind="item",names={enUS="Champion's Silk Cowl"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23264,kind="item",names={enUS="Champion's Silk Mantle"},flags=0,spawns={{450,261.77,86.28,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23272,kind="item",names={enUS="Knight-Captain's Lamellar Breastplate"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23273,kind="item",names={enUS="Knight-Captain's Lamellar Leggings"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23274,kind="item",names={enUS="Knight-Lieutenant's Lamellar Gauntlets"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23275,kind="item",names={enUS="Knight-Lieutenant's Lamellar Sabatons"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23276,kind="item",names={enUS="Lieutenant Commander's Lamellar Headguard"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23277,kind="item",names={enUS="Lieutenant Commander's Lamellar Shoulders"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23278,kind="item",names={enUS="Knight-Lieutenant's Chain Greaves"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23279,kind="item",names={enUS="Knight-Lieutenant's Chain Vices"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23280,kind="item",names={enUS="Knight-Lieutenant's Dragonhide Grips"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23281,kind="item",names={enUS="Knight-Lieutenant's Dragonhide Treads"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23282,kind="item",names={enUS="Knight-Lieutenant's Dreadweave Handwraps"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23283,kind="item",names={enUS="Knight-Lieutenant's Dreadweave Walkers"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23284,kind="item",names={enUS="Knight-Lieutenant's Leather Grips"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23285,kind="item",names={enUS="Knight-Lieutenant's Leather Walkers"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23286,kind="item",names={enUS="Knight-Lieutenant's Plate Gauntlets"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23287,kind="item",names={enUS="Knight-Lieutenant's Plate Greaves"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23288,kind="item",names={enUS="Knight-Lieutenant's Satin Handwraps"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23289,kind="item",names={enUS="Knight-Lieutenant's Satin Walkers"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23290,kind="item",names={enUS="Knight-Lieutenant's Silk Handwraps"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23291,kind="item",names={enUS="Knight-Lieutenant's Silk Walkers"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23292,kind="item",names={enUS="Knight-Captain's Chain Hauberk"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23293,kind="item",names={enUS="Knight-Captain's Chain Legguards"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23294,kind="item",names={enUS="Knight-Captain's Dragonhide Chestpiece"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23295,kind="item",names={enUS="Knight-Captain's Dragonhide Leggings"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23296,kind="item",names={enUS="Knight-Captain's Dreadweave Legguards"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23297,kind="item",names={enUS="Knight-Captain's Dreadweave Tunic"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23298,kind="item",names={enUS="Knight-Captain's Leather Chestpiece"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23299,kind="item",names={enUS="Knight-Captain's Leather Legguards"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23300,kind="item",names={enUS="Knight-Captain's Plate Hauberk"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23301,kind="item",names={enUS="Knight-Captain's Plate Leggings"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23302,kind="item",names={enUS="Knight-Captain's Satin Legguards"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23303,kind="item",names={enUS="Knight-Captain's Satin Tunic"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23304,kind="item",names={enUS="Knight-Captain's Silk Legguards"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23305,kind="item",names={enUS="Knight-Captain's Silk Tunic"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23306,kind="item",names={enUS="Lieutenant Commander's Chain Helm"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23307,kind="item",names={enUS="Lieutenant Commander's Chain Shoulders"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23308,kind="item",names={enUS="Lieutenant Commander's Dragonhide Headguard"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23309,kind="item",names={enUS="Lieutenant Commander's Dragonhide Shoulders"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23310,kind="item",names={enUS="Lieutenant Commander's Dreadweave Cowl"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23311,kind="item",names={enUS="Lieutenant Commander's Dreadweave Spaulders"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23312,kind="item",names={enUS="Lieutenant Commander's Leather Helm"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23313,kind="item",names={enUS="Lieutenant Commander's Leather Shoulders"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23314,kind="item",names={enUS="Lieutenant Commander's Plate Helm"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23315,kind="item",names={enUS="Lieutenant Commander's Plate Shoulders"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23316,kind="item",names={enUS="Lieutenant Commander's Satin Hood"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23317,kind="item",names={enUS="Lieutenant Commander's Satin Mantle"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23318,kind="item",names={enUS="Lieutenant Commander's Silk Cowl"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23319,kind="item",names={enUS="Lieutenant Commander's Silk Mantle"},flags=0,spawns={{449,-7.02,-5.14,5.57}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23320,kind="item",names={enUS="Tablet of Flame Shock VI"},flags=0,spawns={{229,144.59,-258.05,96.5}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23451,kind="item",names={enUS="Grand Marshal's Mageblade"},flags=0,spawns={{449,7.22,33.65,1.14}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23452,kind="item",names={enUS="Grand Marshal's Tome of Power"},flags=0,spawns={{449,7.22,33.65,1.14}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23453,kind="item",names={enUS="Grand Marshal's Tome of Restoration"},flags=0,spawns={{449,7.22,33.65,1.14}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23454,kind="item",names={enUS="Grand Marshal's Warhammer"},flags=0,spawns={{449,7.22,33.65,1.14}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23455,kind="item",names={enUS="Grand Marshal's Demolisher"},flags=0,spawns={{449,7.22,33.65,1.14}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23456,kind="item",names={enUS="Grand Marshal's Swiftblade"},flags=0,spawns={{449,7.22,33.65,1.14}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23464,kind="item",names={enUS="High Warlord's Battle Mace"},flags=0,spawns={{450,244.06,103.59,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23465,kind="item",names={enUS="High Warlord's Destroyer"},flags=0,spawns={{450,244.06,103.59,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23466,kind="item",names={enUS="High Warlord's Spellblade"},flags=0,spawns={{450,244.06,103.59,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23467,kind="item",names={enUS="High Warlord's Quickblade"},flags=0,spawns={{450,244.06,103.59,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23468,kind="item",names={enUS="High Warlord's Tome of Destruction"},flags=0,spawns={{450,244.06,103.59,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23469,kind="item",names={enUS="High Warlord's Tome of Mending"},flags=0,spawns={{450,244.06,103.59,25.8}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23577,kind="item",names={enUS="The Hungering Cold"},flags=0,spawns={{533,3746.41,-5113.35,142.03}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23665,kind="item",names={enUS="Leggings of Elemental Fury"},flags=0,spawns={{533,2792.8,-3397.56,267.77},{533,2797.11,-3392.17,267.77},{533,2951.15,-3377.97,298.16},{533,2945.15,-3371.97,298.16},{533,2840.57,-3267.43,299.13},{533,2784.77,-3276.68,267.99},{533,2789.26,-3267.53,267.99}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=24101,kind="item",names={enUS="Book of Ferocious Bite V"},flags=0,spawns={{229,87.38,-554.12,111.1}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=24102,kind="item",names={enUS="Manual of Eviscerate IX"},flags=0,spawns={{229,38.16,-385.48,110.8},{229,-8.14,-341.89,111.03},{229,40.85,-453.15,110.94},{229,29.73,-492.84,110.95},{229,26.21,-471.87,110.96},{229,21.39,-471.69,110.96},{229,41.0,-479.19,110.93},{229,-5.03,-352.54,111.03},{229,100.65,-480.02,116.84}}}
-EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=248707,kind="item",names={enUS="Waylaid Crate: Journeyman Parts"},flags=0,spawns={{1,-5224.54,-1220.14,49.79},{1,-5075.5,-1046.24,-3.1},{1,-5116.86,-912.64,-5.4},{1,-5190.19,-1179.26,45.51},{1,-5074.16,-1017.81,-4.83},{1,-4980.21,-923.93,-4.98},{1,-5183.27,-1221.41,48.35},{1,-5158.33,-1112.3,47.36},{1,-4941.67,-958.33,-5.49},{1,-4887.97,-897.82,-4.89},{1,-4958.01,-883.17,-5.83},{1,-5075.54,-952.72,-4.89},{1,-5124.68,-1036.42,-5.51},{1,-5147.51,-890.0,-5.33},{1,-5011.31,-842.11,-5.4},{1,-5012.94,-888.24,-5.73},{1,-4975.68,-838.44,-5.79}}}
+local _, ns = ...
+local first = #EzWoWMapFinderData + 1
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22730,kind="item",names={enUS="Eyestalk Waist Cord"},flags=0,spawns={[[{531,-8578.65,1985.85,100.3}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22731,kind="item",names={enUS="Cloak of the Devoured"},flags=0,spawns={[[{531,-8578.65,1985.85,100.3}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22732,kind="item",names={enUS="Mark of C'Thun"},flags=0,spawns={[[{531,-8578.65,1985.85,100.3}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22733,kind="item",names={enUS="Staff Head of Atiesh"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22734,kind="item",names={enUS="Base of Atiesh"},flags=0,spawns={[[{531,-8578.65,1985.85,100.3}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22740,kind="item",names={enUS="Outrider's Leather Pants"},flags=0,spawns={[[{1,1046.54,-2104.31,123.06}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22741,kind="item",names={enUS="Outrider's Lizardhide Pants"},flags=0,spawns={[[{1,1046.54,-2104.31,123.06}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22747,kind="item",names={enUS="Outrider's Silk Leggings"},flags=0,spawns={[[{1,1046.54,-2104.31,123.06}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22748,kind="item",names={enUS="Sentinel's Chain Leggings"},flags=0,spawns={[[{1,1449.63,-1845.65,126.35}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22749,kind="item",names={enUS="Sentinel's Leather Pants"},flags=0,spawns={[[{1,1449.63,-1845.65,126.35}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22750,kind="item",names={enUS="Sentinel's Lizardhide Pants"},flags=0,spawns={[[{1,1449.63,-1845.65,126.35}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22752,kind="item",names={enUS="Sentinel's Silk Leggings"},flags=0,spawns={[[{1,1449.63,-1845.65,126.35}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22753,kind="item",names={enUS="Sentinel's Lamellar Legguards"},flags=0,spawns={[[{1,1449.63,-1845.65,126.35}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22766,kind="item",names={enUS="Plans: Ironvine Breastplate"},flags=0,spawns={[[{1,-6860.93,753.04,42.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22767,kind="item",names={enUS="Plans: Ironvine Gloves"},flags=0,spawns={[[{1,-6860.93,753.04,42.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22768,kind="item",names={enUS="Plans: Ironvine Belt"},flags=0,spawns={[[{1,-6860.93,753.04,42.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22769,kind="item",names={enUS="Pattern: Bramblewood Belt"},flags=0,spawns={[[{1,-7114.81,357.94,26.38}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22770,kind="item",names={enUS="Pattern: Bramblewood Boots"},flags=0,spawns={[[{1,-7114.81,357.94,26.38}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22771,kind="item",names={enUS="Pattern: Bramblewood Helm"},flags=0,spawns={[[{1,-7114.81,357.94,26.38}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22772,kind="item",names={enUS="Pattern: Sylvan Shoulders"},flags=0,spawns={[[{1,-6802.31,800.04,51.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22773,kind="item",names={enUS="Pattern: Sylvan Crown"},flags=0,spawns={[[{1,-6802.31,800.04,51.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22774,kind="item",names={enUS="Pattern: Sylvan Vest"},flags=0,spawns={[[{1,-6802.31,800.04,51.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22798,kind="item",names={enUS="Might of Menethil"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22799,kind="item",names={enUS="Soulseeker"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22800,kind="item",names={enUS="Brimstone Staff"},flags=0,spawns={[[{533,2909.43,-3999.46,274.28}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22801,kind="item",names={enUS="Spire of Twilight"},flags=0,spawns={[[{533,3508.02,-2931.33,303.01}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22802,kind="item",names={enUS="Kingsfall"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22803,kind="item",names={enUS="Midnight Haze"},flags=0,spawns={[[{533,3253.28,-3310.71,292.68}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22804,kind="item",names={enUS="Maexxna's Fang"},flags=0,spawns={[[{533,3503.04,-3919.22,297.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22806,kind="item",names={enUS="Widow's Remorse"},flags=0,spawns={[[{533,3353.25,-3620.1,261.08}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22807,kind="item",names={enUS="Wraith Blade"},flags=0,spawns={[[{533,3503.04,-3919.22,297.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22808,kind="item",names={enUS="The Castigator"},flags=0,spawns={[[{533,3508.02,-2931.33,303.01}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22809,kind="item",names={enUS="Maul of the Redeemed Crusader"},flags=0,spawns={[[{533,2516.59,-2946.82,245.55}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22810,kind="item",names={enUS="Toxin Injector"},flags=0,spawns={[[{533,3253.28,-3310.71,292.68}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22811,kind="item",names={enUS="Soulstring"},flags=0,spawns={[[{533,2516.59,-2946.82,245.55}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22812,kind="item",names={enUS="Nerubian Slavemaker"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22813,kind="item",names={enUS="Claymore of Unholy Might"},flags=0,spawns={[[{533,3283.09,-3156.96,297.79}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22815,kind="item",names={enUS="Severance"},flags=0,spawns={[[{533,3308.46,-3232.08,294.24}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22816,kind="item",names={enUS="Hatchet of Sundered Bone"},flags=0,spawns={[[{533,2677.99,-3485.05,261.29}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22818,kind="item",names={enUS="The Plague Bearer"},flags=0,spawns={[[{533,3308.46,-3232.08,294.24}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22819,kind="item",names={enUS="Shield of Condemnation"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22820,kind="item",names={enUS="Wand of Fates"},flags=0,spawns={[[{533,3308.46,-3232.08,294.24}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22821,kind="item",names={enUS="Doomfinger"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22843,kind="item",names={enUS="Blood Guard's Chain Greaves"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22852,kind="item",names={enUS="Blood Guard's Dragonhide Treads"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22855,kind="item",names={enUS="Blood Guard's Dreadweave Walkers"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22856,kind="item",names={enUS="Blood Guard's Leather Walkers"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22857,kind="item",names={enUS="Blood Guard's Mail Greaves"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22858,kind="item",names={enUS="Blood Guard's Plate Greaves"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22859,kind="item",names={enUS="Blood Guard's Satin Walkers"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22860,kind="item",names={enUS="Blood Guard's Silk Walkers"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22862,kind="item",names={enUS="Blood Guard's Chain Vices"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22863,kind="item",names={enUS="Blood Guard's Dragonhide Grips"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22864,kind="item",names={enUS="Blood Guard's Leather Grips"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22865,kind="item",names={enUS="Blood Guard's Dreadweave Handwraps"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22867,kind="item",names={enUS="Blood Guard's Mail Vices"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22868,kind="item",names={enUS="Blood Guard's Plate Gauntlets"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22869,kind="item",names={enUS="Blood Guard's Satin Handwraps"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22870,kind="item",names={enUS="Blood Guard's Silk Handwraps"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22872,kind="item",names={enUS="Legionnaire's Plate Hauberk"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22873,kind="item",names={enUS="Legionnaire's Plate Leggings"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22874,kind="item",names={enUS="Legionnaire's Chain Hauberk"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22875,kind="item",names={enUS="Legionnaire's Chain Legguards"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22876,kind="item",names={enUS="Legionnaire's Mail Hauberk"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22877,kind="item",names={enUS="Legionnaire's Dragonhide Chestpiece"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22878,kind="item",names={enUS="Legionnaire's Dragonhide Leggings"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22879,kind="item",names={enUS="Legionnaire's Leather Chestpiece"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22880,kind="item",names={enUS="Legionnaire's Leather Legguards"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22881,kind="item",names={enUS="Legionnaire's Dreadweave Legguards"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22882,kind="item",names={enUS="Legionnaire's Satin Legguards"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22883,kind="item",names={enUS="Legionnaire's Silk Legguards"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22884,kind="item",names={enUS="Legionnaire's Dreadweave Tunic"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22885,kind="item",names={enUS="Legionnaire's Satin Tunic"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22886,kind="item",names={enUS="Legionnaire's Silk Tunic"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22887,kind="item",names={enUS="Legionnaire's Mail Legguards"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22890,kind="item",names={enUS="Tome of Frost Ward V"},flags=0,spawns={[[{1,2622.22,-5977.93,100.76}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22892,kind="item",names={enUS="Dim Necrotic Stone"},flags=0,spawns={[[{0,-9226.02,355.32,73.57},{1,-1578.75,46.79,-0.28},{1,9976.3,1942.98,1326.32},{0,2040.02,326.79,49.74},{1,1245.25,-4385.99,28.42},{0,-5127.95,-672.58,408.15},{0,-9045.26,322.61,93.52},{1,9925.14,1820.71,1324.91},{0,-5193.12,-558.7,396.16},{1,1174.92,-4283.89,20.75},{1,-1473.9,7.46,26.55},{0,-9207.43,254.06,73.7},{0,-9153.51,409.59,92.59},{0,1955.65,342.09,39.4},{1,-1488.16,90.97,6.65},{0,-9128.23,322.5,93.56},{1,9872.9,1883.79,1325.45},{0,-5193.39,-638.08,402.87},{1,1176.26,-4357.65,26.9},{1,-1541.32,-22.45,13.2},{1,1242.56,-4308.21,28.43},{0,1989.75,277.59,46.5},{0,-5125.79,-573.42,402.44},{1,9943.21,1888.18,1326.98},{1,-1522.45,42.59,10.25},{0,-9206.31,426.36,89.42},{1,9924.21,1959.22,1339.25},{0,-5144.27,-622.65,396.52},{0,-9208.7,307.14,74.76},{1,-1543.07,89.15,-1.02}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22897,kind="item",names={enUS="Tome of Conjure Food VII"},flags=0,spawns={[[{329,3455.96,-3103.41,136.54}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22935,kind="item",names={enUS="Touch of Frost"},flags=0,spawns={[[{533,3316.47,-3476.23,287.26}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22936,kind="item",names={enUS="Wristguards of Vengeance"},flags=0,spawns={[[{533,3316.47,-3476.23,287.26}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22937,kind="item",names={enUS="Gem of Nerubis"},flags=0,spawns={[[{533,3316.47,-3476.23,287.26}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22938,kind="item",names={enUS="Cryptfiend Silk Cloak"},flags=0,spawns={[[{533,3316.47,-3476.23,287.26}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22939,kind="item",names={enUS="Band of Unanswered Prayers"},flags=0,spawns={[[{533,3316.47,-3476.23,287.26}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22940,kind="item",names={enUS="Icebane Pauldrons"},flags=0,spawns={[[{533,3353.25,-3620.1,261.08}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22941,kind="item",names={enUS="Polar Shoulder Pads"},flags=0,spawns={[[{533,3353.25,-3620.1,261.08}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22942,kind="item",names={enUS="The Widow's Embrace"},flags=0,spawns={[[{533,3353.25,-3620.1,261.08}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22943,kind="item",names={enUS="Malice Stone Pendant"},flags=0,spawns={[[{533,3353.25,-3620.1,261.08}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22947,kind="item",names={enUS="Pendant of Forgotten Names"},flags=0,spawns={[[{533,3503.04,-3919.22,297.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22954,kind="item",names={enUS="Kiss of the Spider"},flags=0,spawns={[[{533,3503.04,-3919.22,297.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22960,kind="item",names={enUS="Cloak of Suturing"},flags=0,spawns={[[{533,3308.46,-3232.08,294.24}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22961,kind="item",names={enUS="Band of Reanimation"},flags=0,spawns={[[{533,3308.46,-3232.08,294.24}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22967,kind="item",names={enUS="Icy Scale Spaulders"},flags=0,spawns={[[{533,3253.28,-3310.71,292.68}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22968,kind="item",names={enUS="Glacial Mantle"},flags=0,spawns={[[{533,3253.28,-3310.71,292.68}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22981,kind="item",names={enUS="Gluth's Missing Collar"},flags=0,spawns={[[{533,3283.09,-3156.96,297.79}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22983,kind="item",names={enUS="Rime Covered Mantle"},flags=0,spawns={[[{533,3283.09,-3156.96,297.79}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22988,kind="item",names={enUS="The End of Dreams"},flags=0,spawns={[[{533,3253.28,-3310.71,292.68}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22994,kind="item",names={enUS="Digested Hand of Power"},flags=0,spawns={[[{533,3283.09,-3156.96,297.79}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23000,kind="item",names={enUS="Plated Abomination Ribcage"},flags=0,spawns={[[{533,3508.02,-2931.33,303.01}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23001,kind="item",names={enUS="Eye of Diminution"},flags=0,spawns={[[{533,3508.02,-2931.33,303.01}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23004,kind="item",names={enUS="Idol of Longevity"},flags=0,spawns={[[{533,2755.56,-3098.04,267.86}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23005,kind="item",names={enUS="Totem of Flowing Water"},flags=0,spawns={[[{533,2677.99,-3485.05,261.29}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23006,kind="item",names={enUS="Libram of Light"},flags=0,spawns={[[{533,2677.99,-3485.05,261.29}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23009,kind="item",names={enUS="Wand of the Whispering Dead"},flags=0,spawns={[[{533,2755.56,-3098.04,267.86}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23014,kind="item",names={enUS="Iblis, Blade of the Fallen Seraph"},flags=0,spawns={[[{533,2755.56,-3098.04,267.86}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23017,kind="item",names={enUS="Veil of Eclipse"},flags=0,spawns={[[{533,2755.56,-3098.04,267.86}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23018,kind="item",names={enUS="Signet of the Fallen Defender"},flags=0,spawns={[[{533,2755.56,-3098.04,267.86}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23019,kind="item",names={enUS="Icebane Helmet"},flags=0,spawns={[[{533,2795.29,-3708.85,276.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23020,kind="item",names={enUS="Polar Helmet"},flags=0,spawns={[[{533,2642.2,-3388.39,285.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23021,kind="item",names={enUS="The Soul Harvester's Bindings"},flags=0,spawns={[[{533,2642.2,-3388.39,285.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23023,kind="item",names={enUS="Sadist's Collar"},flags=0,spawns={[[{533,2642.2,-3388.39,285.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23025,kind="item",names={enUS="Seal of the Damned"},flags=0,spawns={[[{533,2516.59,-2946.82,245.55}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23027,kind="item",names={enUS="Warmth of Forgiveness"},flags=0,spawns={[[{533,2516.59,-2946.82,245.55}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23028,kind="item",names={enUS="Hailstone Band"},flags=0,spawns={[[{533,2677.99,-3485.05,261.29}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23029,kind="item",names={enUS="Noth's Frigid Heart"},flags=0,spawns={[[{533,2677.99,-3485.05,261.29}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23030,kind="item",names={enUS="Cloak of the Scourge"},flags=0,spawns={[[{533,2677.99,-3485.05,261.29}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23031,kind="item",names={enUS="Band of the Inevitable"},flags=0,spawns={[[{533,2677.99,-3485.05,261.29}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23032,kind="item",names={enUS="Glacial Headdress"},flags=0,spawns={[[{533,2642.2,-3388.39,285.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23033,kind="item",names={enUS="Icy Scale Coif"},flags=0,spawns={[[{533,2795.29,-3708.85,276.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23035,kind="item",names={enUS="Preceptor's Hat"},flags=0,spawns={[[{533,2795.29,-3708.85,276.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23036,kind="item",names={enUS="Necklace of Necropsy"},flags=0,spawns={[[{533,2795.29,-3708.85,276.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23037,kind="item",names={enUS="Ring of Spiritual Fervor"},flags=0,spawns={[[{533,2909.43,-3999.46,274.28}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23038,kind="item",names={enUS="Band of Unnatural Forces"},flags=0,spawns={[[{533,2909.43,-3999.46,274.28}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23039,kind="item",names={enUS="The Eye of Nerub"},flags=0,spawns={[[{533,2909.43,-3999.46,274.28}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23042,kind="item",names={enUS="Loatheb's Reflection"},flags=0,spawns={[[{533,2909.43,-3999.46,274.28}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23053,kind="item",names={enUS="Stormrage's Talisman of Seething"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23054,kind="item",names={enUS="Gressil, Dawn of Ruin"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23055,kind="item",names={enUS="Word of Thawing"},flags=0,spawns={[[{533,2932.04,-3521.47,297.42},{533,3482.52,-3128.99,294.67},{533,2672.42,-2980.3,240.54},{533,3479.1,-3751.97,294.66},{533,2528.51,-3738.34,294.67},{533,3095.57,-2980.92,267.76},{533,3100.27,-3915.21,267.59},{533,2527.65,-3338.24,267.6},{533,3202.71,-3306.62,292.68},{533,2787.71,-3891.92,283.63},{533,3213.0,-3602.33,287.18},{533,2877.22,-3152.82,273.87},{533,3452.43,-3503.11,267.76},{533,3310.4,-2989.6,294.67},{533,3310.0,-3882.32,294.66},{533,2527.89,-3127.86,240.54},{533,2733.12,-3490.58,262.15},{533,2708.77,-3254.22,267.73},{533,2531.09,-3528.93,267.6},{533,3453.7,-3307.19,267.68},{533,2848.77,-2974.11,267.68},{533,3004.58,-3252.08,294.15},{533,3363.16,-3649.0,259.08},{533,2837.3,-3333.04,300.45},{533,2936.49,-3883.08,268.14},{533,3076.99,-3543.55,287.16},{533,2648.41,-3848.37,294.74},{533,3124.71,-3120.88,293.35},{533,3138.52,-3778.58,274.03},{533,3086.04,-3386.8,298.4}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23056,kind="item",names={enUS="Hammer of the Twisting Nether"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23057,kind="item",names={enUS="Gem of Trapped Innocents"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23059,kind="item",names={enUS="Ring of the Dreadnaught"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23060,kind="item",names={enUS="Bonescythe Ring"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23061,kind="item",names={enUS="Ring of Faith"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23062,kind="item",names={enUS="Frostfire Ring"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23063,kind="item",names={enUS="Plagueheart Ring"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23064,kind="item",names={enUS="Ring of the Dreamwalker"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23065,kind="item",names={enUS="Ring of the Earthshatterer"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23066,kind="item",names={enUS="Ring of Redemption"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23067,kind="item",names={enUS="Ring of the Cryptstalker"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23068,kind="item",names={enUS="Legplates of Carnage"},flags=0,spawns={[[{533,2795.29,-3708.85,276.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23069,kind="item",names={enUS="Necro-Knight's Garb"},flags=0,spawns={[[{533,3427.51,-3607.61,267.76},{533,2536.12,-3205.72,240.55},{533,2774.89,-3885.45,289.17},{533,3177.03,-2965.29,267.76},{533,3171.97,-3905.79,267.67},{533,3459.57,-3209.24,287.77},{533,2536.56,-3609.99,267.75},{533,2803.07,-2968.68,246.61},{533,3467.94,-3654.33,285.04},{533,3232.23,-2984.38,287.96},{533,2572.66,-3654.74,285.25},{533,2575.57,-3247.1,254.44},{533,2820.6,-3868.79,267.67},{533,3171.23,-3860.22,267.67},{533,3472.53,-3251.75,267.76},{533,3173.02,-3007.77,267.76},{533,2788.32,-3005.07,240.56},{533,2834.38,-2985.18,262.16},{533,3460.86,-3620.38,267.76},{533,3438.73,-3247.45,267.76},{533,2574.61,-3627.24,270.79},{533,2815.63,-3894.83,268.9},{533,2551.16,-3658.94,287.46},{533,3449.12,-3660.24,287.96},{533,2787.71,-3891.92,283.63},{533,2798.51,-3000.05,244.19},{533,3450.66,-3202.31,290.26},{533,3469.97,-3241.55,270.71},{533,3178.83,-3862.77,267.67},{533,3226.6,-2978.87,285.74}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23070,kind="item",names={enUS="Leggings of Polarity"},flags=0,spawns={[[{533,3508.02,-2931.33,303.01}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23071,kind="item",names={enUS="Leggings of Apocalypse"},flags=0,spawns={[[{533,2516.59,-2946.82,245.55}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23073,kind="item",names={enUS="Boots of Displacement"},flags=0,spawns={[[{533,2642.2,-3388.39,285.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23075,kind="item",names={enUS="Death's Bargain"},flags=0,spawns={[[{533,3283.09,-3156.96,297.79}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23124,kind="item",names={enUS="Staff of Balzaphon"},flags=0,spawns={[[{329,3733.27,-3480.11,131.04}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23125,kind="item",names={enUS="Chains of the Lich"},flags=0,spawns={[[{329,3733.27,-3480.11,131.04}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23126,kind="item",names={enUS="Waistband of Balzaphon"},flags=0,spawns={[[{329,3733.27,-3480.11,131.04}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23127,kind="item",names={enUS="Cloak of Revanchion"},flags=0,spawns={[[{429,-106.3,551.28,-4.4}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23128,kind="item",names={enUS="The Shadow's Grasp"},flags=0,spawns={[[{429,-106.3,551.28,-4.4}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23129,kind="item",names={enUS="Bracers of Mending"},flags=0,spawns={[[{429,-106.3,551.28,-4.4}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23132,kind="item",names={enUS="Lord Blackwood's Blade"},flags=0,spawns={[[{289,200.2,150.84,109.88}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23139,kind="item",names={enUS="Lord Blackwood's Buckler"},flags=0,spawns={[[{289,200.2,150.84,109.88}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23156,kind="item",names={enUS="Blackwood's Thigh"},flags=0,spawns={[[{289,200.2,150.84,109.88}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23160,kind="item",names={enUS="Friendship Bread"},flags=0,spawns={[[{0,-8621.17,744.42,96.86},{1,-6856.12,708.38,43.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23161,kind="item",names={enUS="Freshly-Squeezed Lemonade"},flags=0,spawns={[[{0,-8621.17,744.42,96.86},{1,-6856.12,708.38,43.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23171,kind="item",names={enUS="The Axe of Severing"},flags=0,spawns={[[{33,-225.13,2302.95,94.76}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23173,kind="item",names={enUS="Abomination Skin Leggings"},flags=0,spawns={[[{33,-225.13,2302.95,94.76}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23177,kind="item",names={enUS="Lady Falther'ess' Finger"},flags=0,spawns={[[{129,2583.18,695.86,56.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23178,kind="item",names={enUS="Mantle of Lady Falther'ess"},flags=0,spawns={[[{129,2583.18,695.86,56.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23197,kind="item",names={enUS="Idol of the Moon"},flags=0,spawns={[[{1,-8506.98,-2536.04,43.3},{1,-7828.52,934.79,-0.4},{1,-7630.52,1323.37,2.62},{1,-7326.09,1304.46,7.23},{1,-7302.47,600.01,1.14},{1,-6784.24,1234.61,6.29},{1,-6605.68,1801.24,0.28},{1,-7403.7,821.94,1.45},{1,-4382.33,243.59,25.58},{1,-7173.66,-3795.38,8.47},{1,-7381.78,-4027.6,9.01},{1,-7570.78,-4490.73,9.01},{1,-8636.91,-3797.3,21.51},{1,-7305.97,-3206.02,9.64},{1,-7402.15,-3640.85,9.44},{1,-7818.68,-3306.44,62.74},{1,-6846.83,202.21,3.25},{1,-7849.5,1764.16,-0.21},{1,-7426.78,332.49,8.83},{1,-7131.6,1450.79,2.81}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23198,kind="item",names={enUS="Idol of Brutality"},flags=0,spawns={[[{329,3663.23,-3619.14,137.98},{1,-8506.98,-2536.04,43.3},{1,-7828.52,934.79,-0.4},{1,-7630.52,1323.37,2.62},{1,-7326.09,1304.46,7.23},{1,-7302.47,600.01,1.14},{1,-6784.24,1234.61,6.29},{1,-6605.68,1801.24,0.28},{1,-7403.7,821.94,1.45},{1,-4382.33,243.59,25.58},{1,-7173.66,-3795.38,8.47},{1,-7381.78,-4027.6,9.01},{1,-7570.78,-4490.73,9.01},{1,-8636.91,-3797.3,21.51},{1,-7305.97,-3206.02,9.64},{1,-7402.15,-3640.85,9.44},{1,-7818.68,-3306.44,62.74},{1,-6846.83,202.21,3.25},{1,-7849.5,1764.16,-0.21},{1,-7426.78,332.49,8.83},{1,-7131.6,1450.79,2.81}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23199,kind="item",names={enUS="Totem of the Storm"},flags=0,spawns={[[{1,-8506.98,-2536.04,43.3},{1,-7828.52,934.79,-0.4},{1,-7630.52,1323.37,2.62},{1,-7326.09,1304.46,7.23},{1,-7302.47,600.01,1.14},{1,-6784.24,1234.61,6.29},{1,-6605.68,1801.24,0.28},{1,-7403.7,821.94,1.45},{1,-4382.33,243.59,25.58},{1,-7173.66,-3795.38,8.47},{1,-7381.78,-4027.6,9.01},{1,-7570.78,-4490.73,9.01},{1,-8636.91,-3797.3,21.51},{1,-7305.97,-3206.02,9.64},{1,-7402.15,-3640.85,9.44},{1,-7818.68,-3306.44,62.74},{1,-6846.83,202.21,3.25},{1,-7849.5,1764.16,-0.21},{1,-7426.78,332.49,8.83},{1,-7131.6,1450.79,2.81}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23200,kind="item",names={enUS="Totem of Sustaining"},flags=0,spawns={[[{289,178.72,-91.02,70.86}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23201,kind="item",names={enUS="Libram of Divinity"},flags=0,spawns={[[{289,178.72,-91.02,70.86}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23203,kind="item",names={enUS="Libram of Fervor"},flags=0,spawns={[[{1,-8506.98,-2536.04,43.3},{1,-7828.52,934.79,-0.4},{1,-7630.52,1323.37,2.62},{1,-7326.09,1304.46,7.23},{1,-7302.47,600.01,1.14},{1,-6784.24,1234.61,6.29},{1,-6605.68,1801.24,0.28},{1,-7403.7,821.94,1.45},{1,-4382.33,243.59,25.58},{1,-7173.66,-3795.38,8.47},{1,-7381.78,-4027.6,9.01},{1,-7570.78,-4490.73,9.01},{1,-8636.91,-3797.3,21.51},{1,-7305.97,-3206.02,9.64},{1,-7402.15,-3640.85,9.44},{1,-7818.68,-3306.44,62.74},{1,-6846.83,202.21,3.25},{1,-7849.5,1764.16,-0.21},{1,-7426.78,332.49,8.83},{1,-7131.6,1450.79,2.81}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23219,kind="item",names={enUS="Girdle of the Mentor"},flags=0,spawns={[[{533,2755.56,-3098.04,267.86}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23220,kind="item",names={enUS="Crystal Webbed Robe"},flags=0,spawns={[[{533,3503.04,-3919.22,297.6}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23221,kind="item",names={enUS="Misplaced Servo Arm"},flags=0,spawns={[[{533,3101.95,-3883.86,267.59},{533,3453.53,-3739.18,294.66},{533,3310.0,-3882.32,294.66},{533,3453.54,-3530.66,267.59},{533,2556.06,-3338.6,267.6},{533,2556.3,-3128.22,240.54},{533,2699.83,-2984.99,240.54},{533,2909.61,-2985.24,267.6},{533,3453.39,-3338.29,267.6},{533,3453.59,-3128.38,294.67},{533,3310.4,-2989.6,294.67},{533,3102.75,-2985.11,267.6},{533,2556.38,-3528.95,267.6},{533,2700.12,-3882.46,294.67},{533,2556.93,-3738.71,294.67},{533,2708.77,-3254.22,267.73},{533,2712.29,-3256.13,267.74},{533,2712.7,-3180.11,267.61},{533,2708.13,-3174.65,267.61},{533,2691.04,-3216.55,267.61},{533,2681.25,-3215.83,267.61},{533,2734.57,-3221.58,267.62},{533,2724.37,-3219.95,267.61},{533,2707.62,-3244.26,267.68},{533,2703.69,-3240.64,267.67},{533,3000.67,-3251.03,294.15},{533,2980.71,-3202.21,294.15},{533,3025.94,-3139.97,294.16},{533,3061.54,-3106.2,294.16},{533,3105.27,-3085.36,294.16}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23237,kind="item",names={enUS="Ring of the Eternal Flame"},flags=0,spawns={[[{533,2708.77,-3254.22,267.73},{533,2712.29,-3256.13,267.74},{533,2712.7,-3180.11,267.61},{533,2708.13,-3174.65,267.61},{533,2691.04,-3216.55,267.61},{533,2681.25,-3215.83,267.61},{533,2734.57,-3221.58,267.62},{533,2724.37,-3219.95,267.61},{533,2707.62,-3244.26,267.68},{533,2703.69,-3240.64,267.67}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23243,kind="item",names={enUS="Champion's Plate Shoulders"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23244,kind="item",names={enUS="Champion's Plate Helm"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23250,kind="item",names={enUS="Prismatic Shell"},flags=0,spawns={[[{1,3547.77,-5357.27,107.56}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23251,kind="item",names={enUS="Champion's Chain Helm"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23252,kind="item",names={enUS="Champion's Chain Shoulders"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23253,kind="item",names={enUS="Champion's Dragonhide Headguard"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23254,kind="item",names={enUS="Champion's Dragonhide Shoulders"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23255,kind="item",names={enUS="Champion's Dreadweave Cowl"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23256,kind="item",names={enUS="Champion's Dreadweave Spaulders"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23257,kind="item",names={enUS="Champion's Leather Helm"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23258,kind="item",names={enUS="Champion's Leather Shoulders"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23259,kind="item",names={enUS="Champion's Mail Headguard"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23260,kind="item",names={enUS="Champion's Mail Pauldrons"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23261,kind="item",names={enUS="Champion's Satin Hood"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23262,kind="item",names={enUS="Champion's Satin Mantle"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23263,kind="item",names={enUS="Champion's Silk Cowl"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23264,kind="item",names={enUS="Champion's Silk Mantle"},flags=0,spawns={[[{450,261.77,86.28,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23272,kind="item",names={enUS="Knight-Captain's Lamellar Breastplate"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23273,kind="item",names={enUS="Knight-Captain's Lamellar Leggings"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23274,kind="item",names={enUS="Knight-Lieutenant's Lamellar Gauntlets"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23275,kind="item",names={enUS="Knight-Lieutenant's Lamellar Sabatons"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23276,kind="item",names={enUS="Lieutenant Commander's Lamellar Headguard"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23277,kind="item",names={enUS="Lieutenant Commander's Lamellar Shoulders"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23278,kind="item",names={enUS="Knight-Lieutenant's Chain Greaves"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23279,kind="item",names={enUS="Knight-Lieutenant's Chain Vices"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23280,kind="item",names={enUS="Knight-Lieutenant's Dragonhide Grips"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23281,kind="item",names={enUS="Knight-Lieutenant's Dragonhide Treads"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23282,kind="item",names={enUS="Knight-Lieutenant's Dreadweave Handwraps"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23283,kind="item",names={enUS="Knight-Lieutenant's Dreadweave Walkers"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23284,kind="item",names={enUS="Knight-Lieutenant's Leather Grips"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23285,kind="item",names={enUS="Knight-Lieutenant's Leather Walkers"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23286,kind="item",names={enUS="Knight-Lieutenant's Plate Gauntlets"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23287,kind="item",names={enUS="Knight-Lieutenant's Plate Greaves"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23288,kind="item",names={enUS="Knight-Lieutenant's Satin Handwraps"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23289,kind="item",names={enUS="Knight-Lieutenant's Satin Walkers"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23290,kind="item",names={enUS="Knight-Lieutenant's Silk Handwraps"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23291,kind="item",names={enUS="Knight-Lieutenant's Silk Walkers"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23292,kind="item",names={enUS="Knight-Captain's Chain Hauberk"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23293,kind="item",names={enUS="Knight-Captain's Chain Legguards"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23294,kind="item",names={enUS="Knight-Captain's Dragonhide Chestpiece"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23295,kind="item",names={enUS="Knight-Captain's Dragonhide Leggings"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23296,kind="item",names={enUS="Knight-Captain's Dreadweave Legguards"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23297,kind="item",names={enUS="Knight-Captain's Dreadweave Tunic"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23298,kind="item",names={enUS="Knight-Captain's Leather Chestpiece"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23299,kind="item",names={enUS="Knight-Captain's Leather Legguards"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23300,kind="item",names={enUS="Knight-Captain's Plate Hauberk"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23301,kind="item",names={enUS="Knight-Captain's Plate Leggings"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23302,kind="item",names={enUS="Knight-Captain's Satin Legguards"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23303,kind="item",names={enUS="Knight-Captain's Satin Tunic"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23304,kind="item",names={enUS="Knight-Captain's Silk Legguards"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23305,kind="item",names={enUS="Knight-Captain's Silk Tunic"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23306,kind="item",names={enUS="Lieutenant Commander's Chain Helm"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23307,kind="item",names={enUS="Lieutenant Commander's Chain Shoulders"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23308,kind="item",names={enUS="Lieutenant Commander's Dragonhide Headguard"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23309,kind="item",names={enUS="Lieutenant Commander's Dragonhide Shoulders"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23310,kind="item",names={enUS="Lieutenant Commander's Dreadweave Cowl"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23311,kind="item",names={enUS="Lieutenant Commander's Dreadweave Spaulders"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23312,kind="item",names={enUS="Lieutenant Commander's Leather Helm"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23313,kind="item",names={enUS="Lieutenant Commander's Leather Shoulders"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23314,kind="item",names={enUS="Lieutenant Commander's Plate Helm"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23315,kind="item",names={enUS="Lieutenant Commander's Plate Shoulders"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23316,kind="item",names={enUS="Lieutenant Commander's Satin Hood"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23317,kind="item",names={enUS="Lieutenant Commander's Satin Mantle"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23318,kind="item",names={enUS="Lieutenant Commander's Silk Cowl"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23319,kind="item",names={enUS="Lieutenant Commander's Silk Mantle"},flags=0,spawns={[[{449,-7.02,-5.14,5.57}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23320,kind="item",names={enUS="Tablet of Flame Shock VI"},flags=0,spawns={[[{229,144.59,-258.05,96.5}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23451,kind="item",names={enUS="Grand Marshal's Mageblade"},flags=0,spawns={[[{449,7.22,33.65,1.14}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23452,kind="item",names={enUS="Grand Marshal's Tome of Power"},flags=0,spawns={[[{449,7.22,33.65,1.14}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23453,kind="item",names={enUS="Grand Marshal's Tome of Restoration"},flags=0,spawns={[[{449,7.22,33.65,1.14}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23454,kind="item",names={enUS="Grand Marshal's Warhammer"},flags=0,spawns={[[{449,7.22,33.65,1.14}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23455,kind="item",names={enUS="Grand Marshal's Demolisher"},flags=0,spawns={[[{449,7.22,33.65,1.14}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23456,kind="item",names={enUS="Grand Marshal's Swiftblade"},flags=0,spawns={[[{449,7.22,33.65,1.14}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23464,kind="item",names={enUS="High Warlord's Battle Mace"},flags=0,spawns={[[{450,244.06,103.59,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23465,kind="item",names={enUS="High Warlord's Destroyer"},flags=0,spawns={[[{450,244.06,103.59,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23466,kind="item",names={enUS="High Warlord's Spellblade"},flags=0,spawns={[[{450,244.06,103.59,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23467,kind="item",names={enUS="High Warlord's Quickblade"},flags=0,spawns={[[{450,244.06,103.59,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23468,kind="item",names={enUS="High Warlord's Tome of Destruction"},flags=0,spawns={[[{450,244.06,103.59,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23469,kind="item",names={enUS="High Warlord's Tome of Mending"},flags=0,spawns={[[{450,244.06,103.59,25.8}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23577,kind="item",names={enUS="The Hungering Cold"},flags=0,spawns={[[{533,3746.41,-5113.35,142.03}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=23665,kind="item",names={enUS="Leggings of Elemental Fury"},flags=0,spawns={[[{533,2792.8,-3397.56,267.77},{533,2797.11,-3392.17,267.77},{533,2951.15,-3377.97,298.16},{533,2945.15,-3371.97,298.16},{533,2840.57,-3267.43,299.13},{533,2784.77,-3276.68,267.99},{533,2789.26,-3267.53,267.99}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=24101,kind="item",names={enUS="Book of Ferocious Bite V"},flags=0,spawns={[[{229,87.38,-554.12,111.1}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=24102,kind="item",names={enUS="Manual of Eviscerate IX"},flags=0,spawns={[[{229,38.16,-385.48,110.8},{229,-8.14,-341.89,111.03},{229,40.85,-453.15,110.94},{229,29.73,-492.84,110.95},{229,26.21,-471.87,110.96},{229,21.39,-471.69,110.96},{229,41.0,-479.19,110.93},{229,-5.03,-352.54,111.03},{229,100.65,-480.02,116.84}]]}}
+EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=248707,kind="item",names={enUS="Waylaid Crate: Journeyman Parts"},flags=0,spawns={[[{1,-5224.54,-1220.14,49.79},{1,-5075.5,-1046.24,-3.1},{1,-5116.86,-912.64,-5.4},{1,-5190.19,-1179.26,45.51},{1,-5074.16,-1017.81,-4.83},{1,-4980.21,-923.93,-4.98},{1,-5183.27,-1221.41,48.35},{1,-5158.33,-1112.3,47.36},{1,-4941.67,-958.33,-5.49},{1,-4887.97,-897.82,-4.89},{1,-4958.01,-883.17,-5.83},{1,-5075.54,-952.72,-4.89},{1,-5124.68,-1036.42,-5.51},{1,-5147.51,-890.0,-5.33},{1,-5011.31,-842.11,-5.4},{1,-5012.94,-888.24,-5.73},{1,-4975.68,-838.44,-5.79}]]}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=3,kind="npc",names={enUS="Flesh Eater"},flags=0,spawns={{0,-10404.2,156.62,35.31},{0,-10365.4,148.42,35.06},{0,-10336.7,139.68,34.17},{0,-10422.5,190.39,36.73},{0,-10420.2,217.39,34.14},{0,-10303.8,238.12,34.73},{0,-10406.0,247.34,35.09},{0,-10381.9,234.05,33.08},{0,-10419.2,148.4,35.72}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=6,kind="npc",names={enUS="Kobold Vermin"},flags=0,spawns={{0,-8783.05,-161.56,82.04},{0,-8774.13,-184.49,83.18},{0,-8797.12,-174.59,81.63},{0,-8794.96,-134.15,83.04},{0,-8786.59,-143.46,82.41},{0,-8768.46,-176.43,83.44},{0,-8752.95,-160.78,84.24},{0,-8779.8,-195.35,84.05},{0,-8775.9,-148.47,81.41},{0,-8765.28,-93.41,89.72},{0,-8771.45,-115.92,83.36},{0,-8794.01,-118.5,83.53},{0,-8778.78,-125.73,82.78},{0,-8781.3,-115.55,82.86},{0,-8766.97,-117.39,83.69},{0,-8747.94,-119.27,85.45},{0,-8772.89,-103.59,86.16},{0,-8759.01,-128.91,83.25},{0,-8753.58,-192.76,85.8},{0,-8757.55,-180.68,85.01},{0,-8806.91,-226.33,82.87},{0,-8760.26,-201.47,86.3},{0,-8784.33,-245.05,83.12},{0,-8765.42,-256.05,80.69},{0,-8810.02,-217.03,83.62},{0,-8809.45,-233.87,82.5},{0,-8805.95,-244.94,82.42},{0,-8796.38,-247.37,82.44},{0,-8794.48,-262.87,82.58},{0,-8768.17,-190.5,84.55}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=30,kind="npc",names={enUS="Forest Spider"},flags=0,spawns={{0,-9233.27,271.08,72.78},{0,-9259.6,444.42,84.38},{0,-9390.82,286.73,62.52},{0,-9383.82,200.19,61.44},{0,-9483.68,547.62,53.29},{0,-9524.25,426.61,53.05},{0,-9538.36,294.27,53.46},{0,-9559.39,217.84,56.78},{0,-9625.72,209.42,47.99},{0,-9646.86,371.2,42.76},{0,-9760.26,162.95,53.44},{0,-9714.55,12.65,40.66},{0,-9678.46,120.61,47.19},{0,-9609.84,82.46,61.2},{0,-9636.07,188.92,47.54},{0,-9588.36,-12.22,61.69}}}
@@ -612,3 +614,18 @@ EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=737,kind="npc",names={enUS="Kebok"
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=738,kind="npc",names={enUS="Private Thorsen"},flags=3,spawns={{0,-11313.9,-202.77,75.58}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=739,kind="npc",names={enUS="Brother Nimetz"},flags=2,spawns={{0,-11320.2,-193.34,76.23}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=740,kind="npc",names={enUS="Adolescent Whelp"},flags=0,spawns={{0,-10607.8,-2595.48,23.56},{0,-10638.8,-2573.72,22.56},{0,-10557.8,-2551.18,19.69},{0,-10535.5,-2618.63,22.98},{0,-10528.5,-2541.92,19.84},{0,-10579.1,-2478.08,22.57},{0,-10642.5,-2517.79,26.84}}}
+if type(ns) == "table" and ns.AddLocations then
+    ns.AddLocations(first)
+else
+    -- Standalone data readers use the original array format.
+    for i = first, #EzWoWMapFinderData do
+        local list = EzWoWMapFinderData[i].spawns
+        if type(list[1]) == "string" then
+            local raw = list[1]
+            list[1] = nil
+            for m, x, y, z in raw:gmatch("{([^,]+),([^,]+),([^,]+),([^}]+)}") do
+                list[#list + 1] = { tonumber(m), tonumber(x), tonumber(y), tonumber(z) }
+            end
+        end
+    end
+end

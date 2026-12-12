@@ -1,4 +1,9 @@
 EzWoWMapFinderTranslations = EzWoWMapFinderTranslations or {}
+local _, ns = ...
+if ns and ns.SharedData and ns.SharedData.DeferBundledLocale and ns.SharedData.DeferBundledLocale("zhCN") then
+    EzWoWMapFinderTranslations.zhCN = EzWoWMapFinderTranslations.zhCN or {}
+    return
+end
 local L = EzWoWMapFinderTranslations.zhCN or {}
 EzWoWMapFinderTranslations.zhCN = L
 local T_item = L.item or {}

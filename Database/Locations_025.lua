@@ -1,4 +1,6 @@
 EzWoWMapFinderData = EzWoWMapFinderData or {}
+local _, ns = ...
+local first = #EzWoWMapFinderData + 1
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=10209,kind="object",names={enUS="Wooden Chair"},flags=0,spawns={{0,-8603.98,392.58,102.93}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=10210,kind="object",names={enUS="Wooden Chair"},flags=0,spawns={{0,-8564.63,702.33,103.53}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=10211,kind="object",names={enUS="Wooden Chair"},flags=0,spawns={{0,-8566.48,704.9,103.55}}}
@@ -612,3 +614,18 @@ EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22806,kind="object",names={enUS="W
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22811,kind="object",names={enUS="Wooden Chair"},flags=0,spawns={{1,-3630.92,-4457.0,13.63},{0,-9476.91,29.67,56.34}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22812,kind="object",names={enUS="Wooden Chair"},flags=0,spawns={{1,-3629.55,-4456.69,13.63},{0,-9475.51,29.79,56.34}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=22813,kind="object",names={enUS="Wooden Chair"},flags=0,spawns={{1,-3624.63,-4456.84,13.63},{0,-9470.65,28.96,56.34}}}
+if type(ns) == "table" and ns.AddLocations then
+    ns.AddLocations(first)
+else
+    -- Standalone data readers use the original array format.
+    for i = first, #EzWoWMapFinderData do
+        local list = EzWoWMapFinderData[i].spawns
+        if type(list[1]) == "string" then
+            local raw = list[1]
+            list[1] = nil
+            for m, x, y, z in raw:gmatch("{([^,]+),([^,]+),([^,]+),([^}]+)}") do
+                list[#list + 1] = { tonumber(m), tonumber(x), tonumber(y), tonumber(z) }
+            end
+        end
+    end
+end

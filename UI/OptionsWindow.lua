@@ -38,6 +38,7 @@ function SettingsDialog.openDonateDialog()
             ns.UIKit:ApplyBackdrop(windowFrame)
             windowFrame:SetBackdropColor(unpack(Theme.bg))
             windowFrame:SetBackdropBorderColor(unpack(Theme.accent))
+            if ns.Skin then ns.Skin.Window(windowFrame) end
         end
         if UISpecialFrames then tinsert(UISpecialFrames, "EzWoWMapFinderDonate") end
         local titleStr = windowFrame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
@@ -57,6 +58,7 @@ function SettingsDialog.openDonateDialog()
             ns.UIKit:ApplyBackdrop(inputBox)
             inputBox:SetBackdropColor(0.047, 0.067, 0.086, 0.96)
             inputBox:SetBackdropBorderColor(unpack(Theme.border))
+            if ns.Skin then ns.Skin.Input(inputBox) end
         end
         inputBox:SetFontObject(ChatFontNormal)
         inputBox:SetTextColor(unpack(Theme.text))
@@ -141,6 +143,7 @@ function SettingsDialog.buildMapFinderSettingsFrame()
         ns.UIKit:ApplyBackdrop(windowFrame, 1, 1)
         windowFrame:SetBackdropColor(unpack(Theme.bg))
         windowFrame:SetBackdropBorderColor(unpack(Theme.border))
+        if ns.Skin then ns.Skin.Window(windowFrame) end
     end
     if UISpecialFrames then tinsert(UISpecialFrames, "EzWoWMapFinderSettings") end
 
@@ -165,6 +168,7 @@ function SettingsDialog.buildMapFinderSettingsFrame()
     accentLine:SetPoint("BOTTOMLEFT", top, "BOTTOMLEFT", 0, 0)
     accentLine:SetPoint("BOTTOMRIGHT", top, "BOTTOMRIGHT", 0, 0)
     accentLine:SetHeight(2)
+    if ns.Skin then ns.Skin.Header(top, accentLine) end
 
     local titleIcon = top:CreateTexture(nil, "ARTWORK")
     titleIcon:SetSize(28, 28)
@@ -196,6 +200,7 @@ function SettingsDialog.buildMapFinderSettingsFrame()
     secTitle:SetPoint("TOPLEFT", 20, -68)
     secTitle:SetTextColor(unpack(Theme.accent))
     windowFrame.secTitle = secTitle
+    if ns.Skin then ns.Skin.Section(secTitle) end
 
     local secLine = windowFrame:CreateTexture(nil, "ARTWORK")
     secLine:SetColorTexture(0.204, 0.298, 0.357, 0.85)
@@ -250,6 +255,7 @@ function SettingsDialog.buildMapFinderSettingsFrame()
 
     local function createCheckOptionRow(yOffset, dbKey, onToggle)
         local checkWidget = CreateFrame("CheckButton", nil, windowFrame, "UICheckButtonTemplate")
+        if ns.Skin then ns.Skin.Check(checkWidget) end
         checkWidget:SetSize(22, 22)
         checkWidget:SetPoint("TOPLEFT", 18, yOffset + LANG_ROWS_SAVED)
         checkWidget.label = checkWidget:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
@@ -503,12 +509,14 @@ function SettingsDialog.buildMapFinderSettingsFrame()
             ns.UIKit:ApplyBackdrop(popup)
             popup:SetBackdropColor(unpack(Theme.bg))
             popup:SetBackdropBorderColor(unpack(Theme.accent))
+            if ns.Skin then ns.Skin.Card(popup) end
         end
         popup.rows = {}
         for index, t in ipairs(types) do
             local col = (index - 1) >= rowsPerCol and 1 or 0
             local row = (index - 1) % rowsPerCol
             local check = CreateFrame("CheckButton", nil, popup, "UICheckButtonTemplate")
+            if ns.Skin then ns.Skin.Check(check) end
             check:SetSize(20, 20)
             check:SetPoint("TOPLEFT", 8 + col * 182, -8 - row * 22)
             local icon = check:CreateTexture(nil, "ARTWORK")

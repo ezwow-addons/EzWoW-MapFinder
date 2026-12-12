@@ -540,6 +540,13 @@ function EntityExplorerPanel.sortResultsByProximity()
                 end
             end
         end
+        -- A raid name takes priority over a zone match (Hyjal Summit vs. the Hyjal door to Barrow Deeps).
+        if entry.kind == "dungeon" then
+            tier = -1
+            for _, matcher in ipairs(activeMatchers or {}) do
+                if ns.MatchEntityContentFast(entry, matcher) then tier = -2; break end
+            end
+        end
         tierOf[entry], distOf[entry], orderOf[entry] = tier, best, index
         if bestIdx then nearestSpawnByEntity[entry] = bestIdx end
     end
@@ -694,9 +701,9 @@ function EntityExplorerPanel.restartAsyncEntitySearch()
     acquireCategoryEntityPool(ns.activeCategory)
     local rawText = edit:GetText() or ""
     local leadTrimmed = lower(rawText:gsub("^[ \t\r\n>]+", ""))
-    local prefixChar, afterPrefix = leadTrimmed:match("^([mrnoqip])[ \t]+(.*)$")
+    local prefixChar, afterPrefix = leadTrimmed:match("^([dmrnoqip])[ \t]+(.*)$")
     if not prefixChar then
-        prefixChar, afterPrefix = leadTrimmed:match("^%[([mrnoqip])%]%s*(.*)$")
+        prefixChar, afterPrefix = leadTrimmed:match("^%[([dmrnoqip])%]%s*(.*)$")
     end
 
     local poolKey = prefixChar and BADGE_PREFIX_POOLS[prefixChar]
@@ -1006,6 +1013,7 @@ function EntityExplorerPanel.init()
         ns.UIKit:ApplyBackdrop(uiPanel)
         uiPanel:SetBackdropColor(unpack(Theme.bg))
         uiPanel:SetBackdropBorderColor(unpack(Theme.border))
+        if ns.Skin then ns.Skin.Window(uiPanel) end
     else
         local backdropTex = uiPanel:CreateTexture(nil, "BACKGROUND")
         backdropTex:SetAllPoints(uiPanel)
@@ -1021,6 +1029,7 @@ function EntityExplorerPanel.init()
     headerLine:SetPoint("TOPRIGHT", headerBg, "BOTTOMRIGHT", 0, 0)
     headerLine:SetHeight(1)
     headerLine:SetColorTexture(unpack(Theme.accent))
+    if ns.Skin then ns.Skin.Header(uiPanel, headerLine, headerBg) end
 
     uiPanel.head = uiPanel:CreateFontString(nil, "OVERLAY", "GameFontNormal")
     uiPanel.head:SetPoint("LEFT", headerBg, "LEFT", 10, 0)
@@ -1036,6 +1045,7 @@ function EntityExplorerPanel.init()
         ns.UIKit:ApplyBackdrop(close)
         close:SetBackdropColor(0.071, 0.094, 0.122, 0.90)
         close:SetBackdropBorderColor(unpack(Theme.border))
+        if ns.Skin then ns.Skin.Button(close, "red") end
     end
     local dismissTxt = close:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     dismissTxt:SetPoint("CENTER", 0, 0)
@@ -1061,6 +1071,7 @@ function EntityExplorerPanel.init()
         ns.UIKit:ApplyBackdrop(gearBtn)
         gearBtn:SetBackdropColor(0.071, 0.094, 0.122, 0.90)
         gearBtn:SetBackdropBorderColor(unpack(Theme.border))
+        if ns.Skin then ns.Skin.Button(gearBtn) end
     end
     gearBtn.label = gearBtn:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     gearBtn.label:SetPoint("CENTER", 0, 0)
@@ -1100,6 +1111,7 @@ function EntityExplorerPanel.init()
             end
         end
         checkWidget.label:SetTextColor(unpack(isActive and Theme.accent or Theme.muted))
+        if ns.Skin then ns.Skin.Select(checkWidget, isActive) end
     end
     for index, categoryKey in ipairs(cats) do
         local checkWidget = CreateFrame("Button", nil, uiPanel, BackdropTemplateMixin and "BackdropTemplate" or nil)
@@ -1136,6 +1148,7 @@ function EntityExplorerPanel.init()
         ns.UIKit:ApplyBackdrop(edit)
         edit:SetBackdropColor(0.047, 0.067, 0.086, 0.96)
         edit:SetBackdropBorderColor(unpack(Theme.border))
+        if ns.Skin then ns.Skin.Input(edit) end
     end
     edit:SetFontObject(ChatFontNormal)
     edit:SetTextColor(unpack(Theme.text))
@@ -1226,6 +1239,9 @@ function EntityExplorerPanel.init()
                 else
                     GameTooltip:AddLine(zName, 0.929, 0.957, 0.969)
                 end
+            end
+            if recordEntry.entranceNote then
+                GameTooltip:AddLine(recordEntry.entranceNote[ns.activeLocale] or recordEntry.entranceNote.enUS, 0.8, 0.8, 0.8, true)
             end
             -- the spot above came from other EzWoW users (Modules/NpcSpots.lua)
             local shownSpot = recordEntry.spawns and recordEntry.spawns[(spCount == 1) and 1 or spIdx]

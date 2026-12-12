@@ -1,4 +1,6 @@
 EzWoWMapFinderData = EzWoWMapFinderData or {}
+local _, ns = ...
+local first = #EzWoWMapFinderData + 1
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=4680,kind="npc",names={enUS="Doomwarder Captain"},flags=0,spawns={{1,-2075.86,1913.09,68.22},{1,-2063.22,1871.55,69.4},{1,-2043.25,1943.66,72.35},{1,-2051.81,1904.82,70.48},{1,-2001.41,1920.69,69.21}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=4681,kind="npc",names={enUS="Mage Hunter"},flags=0,spawns={{1,-1811.03,1676.13,61.47},{1,-1735.42,1693.75,61.7},{1,-1877.15,1686.21,62.13},{1,-1812.51,1614.18,61.39},{1,-1852.27,1824.36,62.48},{1,-1877.28,1727.31,65.38},{1,-1729.74,1721.32,67.77},{1,-1921.7,1836.93,66.63}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=4682,kind="npc",names={enUS="Nether Sister"},flags=0,spawns={{1,-2100.22,1868.85,66.87},{1,-1903.2,1789.22,67.95},{1,-1893.02,1798.69,67.93},{1,-1850.16,1778.95,68.03}}}
@@ -612,3 +614,18 @@ EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=5725,kind="npc",names={enUS="Death
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=5731,kind="npc",names={enUS="Apothecary Vallia"},flags=0,spawns={{0,1481.33,308.52,-61.19}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=5732,kind="npc",names={enUS="Apothecary Katrina"},flags=0,spawns={{0,1550.35,370.31,-62.1}}}
 EzWoWMapFinderData[#EzWoWMapFinderData+1]={id=5733,kind="npc",names={enUS="Apothecary Lycanus"},flags=0,spawns={{0,1453.95,351.29,-62.1}}}
+if type(ns) == "table" and ns.AddLocations then
+    ns.AddLocations(first)
+else
+    -- Standalone data readers use the original array format.
+    for i = first, #EzWoWMapFinderData do
+        local list = EzWoWMapFinderData[i].spawns
+        if type(list[1]) == "string" then
+            local raw = list[1]
+            list[1] = nil
+            for m, x, y, z in raw:gmatch("{([^,]+),([^,]+),([^,]+),([^}]+)}") do
+                list[#list + 1] = { tonumber(m), tonumber(x), tonumber(y), tonumber(z) }
+            end
+        end
+    end
+end

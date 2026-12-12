@@ -114,14 +114,20 @@ local MERGE_PIXELS = 12
 
 local pins = {}
 local questIndex      -- questID -> quest entry of the built-in data
-local npcBySpot       -- "continent:x:y" -> npc entry (name for the tooltip)
+local npcBySpot       -- rounded world position -> npc entry
 local entryByKey      -- "npc:id" / "object:id" -> entry
 
 local function isSecret(v) return issecretvalue and issecretvalue(v) end
 
 local function spotKey(sp)
     if type(sp) ~= "table" or type(sp[2]) ~= "number" or type(sp[3]) ~= "number" then return nil end
-    return tostring(sp[1]) .. ":" .. math.floor(sp[2] + 0.5) .. ":" .. math.floor(sp[3] + 0.5)
+    local m, x, y = sp[1], math.floor(sp[2] + 0.5), math.floor(sp[3] + 0.5)
+    -- Exact integer key within the double mantissa; keep non-world coordinates distinct.
+    if type(m) == "number" and m >= 0 and m < 524288 and m == math.floor(m)
+        and x >= -65536 and x < 65536 and y >= -65536 and y < 65536 then
+        return (m * 131072 + x + 65536) * 131072 + y + 65536
+    end
+    return tostring(m) .. ":" .. x .. ":" .. y
 end
 
 -- "[16] " for a quest in the log (its level), "" when the level isn't known.
@@ -167,12 +173,19 @@ end
 function QuestLogPins.buildIndexes()
     if questIndex then return end
     if InCombatLockdown and InCombatLockdown() then return end
-    local quests, bySpot, byKey = {}, {}, {}
+    local index = ns.EntityIndex and ns.EntityIndex()
+    local quests, bySpot, byKey = index and index.quest or {}, {}, {}
+    if index then
+        setmetatable(byKey, { __index = function(_, key)
+            local kind, id = key:match("^(%a+):(%d+)$")
+            if kind == "npc" or kind == "object" then return index[kind][tonumber(id)] end
+        end })
+    end
     for _, e in ipairs(_G.EzWoWMapFinderData or {}) do
-        if (e.kind == "npc" or e.kind == "object") and e.id and e.spawns then
+        if not index and (e.kind == "npc" or e.kind == "object") and e.id and e.spawns then
             byKey[e.kind .. ":" .. e.id] = byKey[e.kind .. ":" .. e.id] or e
         end
-        if e.kind == "quest" and e.id then
+        if not index and e.kind == "quest" and e.id then
             quests[e.id] = e
         elseif e.kind == "npc" and e.spawns then
             for _, sp in ipairs(e.spawns) do

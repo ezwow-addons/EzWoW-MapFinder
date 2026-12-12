@@ -1,4 +1,9 @@
 EzWoWMapFinderTranslations = EzWoWMapFinderTranslations or {}
+local _, ns = ...
+if ns and ns.SharedData and ns.SharedData.DeferBundledLocale and ns.SharedData.DeferBundledLocale("ruRU") then
+    EzWoWMapFinderTranslations.ruRU = EzWoWMapFinderTranslations.ruRU or {}
+    return
+end
 local L = EzWoWMapFinderTranslations.ruRU or {}
 EzWoWMapFinderTranslations.ruRU = L
 local T_item = L.item or {}

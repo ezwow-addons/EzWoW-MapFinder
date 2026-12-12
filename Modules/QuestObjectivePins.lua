@@ -357,9 +357,11 @@ local MAX_GUESS_ENTRIES = 80
 local function buildDropIndexes()
     if npcById then return end
     QuestObjectivePins.buildNameIndex()
-    npcById, npcByWord, objectById, itemById = {}, {}, {}, {}
+    local index = ns.EntityIndex and ns.EntityIndex()
+    npcById, npcByWord, objectById, itemById = {}, {}, {}, index and index.item or {}
     for _, e in ipairs(_G.EzWoWMapFinderData or {}) do
-        if e.id and type(e.spawns) == "table" and #e.spawns > 0 then
+        if (e.kind == "npc" or e.kind == "object" or (not index and e.kind == "item"))
+            and e.id and type(e.spawns) == "table" and #e.spawns > 0 then
             if e.kind == "npc" then
                 npcById[e.id] = npcById[e.id] or e
             elseif e.kind == "object" then
@@ -683,7 +685,8 @@ local function entriesFromId(objType, id)
         return objectById[id] and { objectById[id] } or nil
     elseif objType == "item" then
         local list = {}
-        if itemById[id] then list[1] = itemById[id] end
+        local item = itemById[id]
+        if item and item.spawns and item.spawns[1] then list[1] = item end
         local qd = questDataTable()
         local drops = qd and type(qd.itemDrops) == "table" and qd.itemDrops[id]
         if type(drops) == "table" then

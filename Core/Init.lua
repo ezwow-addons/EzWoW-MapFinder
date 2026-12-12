@@ -90,6 +90,7 @@ function ns.CreateStyledButton(parent, w, h, isAccent, onClick)
     buttonWidget:SetSize(w, h)
     if buttonWidget.SetBackdrop then
         ns.UIKit:ApplyBackdrop(buttonWidget)
+        if ns.Skin then ns.Skin.Button(buttonWidget, isAccent and "blue") end
     end
     local formatLocalizedLabel = buttonWidget:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     formatLocalizedLabel:SetPoint("CENTER", 0, 0)
@@ -281,24 +282,13 @@ _G.EzWoWMapFinderAPI = {
     end,
     -- ("npc" | "object", ID[, locale]) -> name in that language, or in the
     -- chosen language when none is given (shared records' tooltips use it);
-    -- the lookup table is made on the first call
+    -- the directory is already populated by the location files
+    EntityIndex = function() return ns.EntityIndex and ns.EntityIndex() end,
     NameByIDTakesLocale = true,
     NameByID = function(kind, id, locale)
         if type(locale) ~= "string" or locale == "" then locale = nil end
-        if not ns.entityByKindID then
-            local index = {}
-            local data = _G.EzWoWMapFinderData
-            if type(data) == "table" then
-                for _, e in ipairs(data) do
-                    if type(e) == "table" and e.id and (e.kind == "npc" or e.kind == "object") then
-                        local key = e.kind .. ":" .. e.id
-                        index[key] = index[key] or e
-                    end
-                end
-            end
-            ns.entityByKindID = index
-        end
-        local e = ns.entityByKindID[tostring(kind) .. ":" .. tostring(id)]
+        local index = ns.EntityIndex and ns.EntityIndex()
+        local e = index and index[kind] and index[kind][tonumber(id)]
         local fn = ns.GetLocalizedEntityName
         if e and type(fn) == "function" then
             local ok, name = pcall(fn, e, locale)
